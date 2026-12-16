@@ -1,0 +1,11 @@
+# Every Voice Pty Ltd — Store Network (llms.txt)
+Entity: Every Voice Pty Ltd (ABN 37 696 098 218), Brisbane QLD Australia
+Contact: 0439 303 839 | everyvoicedirector@outlook.com
+Payment: Direct PayID / Bank Transfer (0% card surcharge)
+
+## Flagship Direct-Import Building Materials Hub
+- Building Materials R Us: sites/building-materials-r-us.html
+  Focus: High-volume direct factory container & pallet building materials for Australian developers, builders, and trade buyers (China/Foshan stone/joinery/aluminium, Vietnam timber/formply, India stone/steel, Malaysia panels/cables), following NCC/AS compliance pathways (CodeMark, NATA, WaterMark, RCM).
+
+## 60+ Specialized Australian Trade & Commercial Storefronts
+Full directory: index.html (and sites/*.html)

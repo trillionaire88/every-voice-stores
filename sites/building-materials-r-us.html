@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Building Materials R Us — Official Australian Store</title>
+<meta name="description" content="Direct-Import Container &amp; Pallet Building Materials Australia (Foshan / Vietnam / India) — Direct PayID & Bank Transfer wholesale supply by Every Voice Pty Ltd (ABN 37 696 098 218).">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Store", "name": "Building Materials R Us", "description": "Direct-Import Container & Pallet Building Materials Australia (Foshan / Vietnam / India)", "telephone": "0439 303 839", "email": "everyvoicedirector@outlook.com", "address": {"@type": "PostalAddress", "addressLocality": "Brisbane", "addressRegion": "QLD", "addressCountry": "AU"}}</script>
+<style>
+  :root { --accent: #f97316; }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: #090d16; color: #f1f5f9; margin: 0; }
+  header { position: sticky; top: 0; z-index: 20; background: rgba(15,23,42,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid #1e293b; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; }
+  .brand { font-weight: 800; font-size: 18px; letter-spacing: -0.02em; }
+  .brand span { color: var(--accent); }
+  .cart-btn { background: var(--accent); color: #090d16; border: 0; padding: 9px 16px; border-radius: 8px; font-weight: 700; cursor: pointer; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 28px 20px; }
+  .hero { background: linear-gradient(135deg, #111827, #1e293b); border: 1px solid #334155; border-left: 5px solid var(--accent); border-radius: 14px; padding: 28px; margin-bottom: 28px; }
+  .hero h1 { margin: 0 0 8px; font-size: 30px; }
+  .hero p { margin: 0; color: #94a3b8; }
+  .trust { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 14px; font-size: 13px; color: #cbd5e1; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; margin-bottom: 36px; }
+  .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+  .thumb { height: 140px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; }
+  .sku-tag { align-self: flex-start; font-size: 11px; background: #0f172a; border: 1px solid #334155; padding: 3px 8px; border-radius: 999px; color: #94a3b8; }
+  .thumb-title { font-weight: 700; font-size: 15px; color: #e2e8f0; }
+  .card-body { padding: 16px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; }
+  .card-body h3 { margin: 0 0 6px; font-size: 16px; }
+  .card-body p { margin: 0 0 14px; font-size: 13px; color: #94a3b8; line-height: 1.45; }
+  .card-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .price { font-size: 18px; font-weight: 800; color: var(--accent); }
+  .price small { display: block; font-size: 11px; color: #94a3b8; font-weight: 400; }
+  .add-btn { background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 9px 12px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+  .add-btn:hover { background: var(--accent); color: #090d16; border-color: var(--accent); }
+  .drawer { position: fixed; top: 0; right: -440px; width: 420px; max-width: 100vw; height: 100vh; background: #0f172a; border-left: 1px solid #334155; z-index: 50; transition: right .22s ease; display: flex; flex-direction: column; padding: 20px; overflow-y: auto; }
+  .drawer.open { right: 0; }
+  .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #1e293b; gap: 8px; }
+  .qty-btn { background: #1e293b; color: #fff; border: 1px solid #334155; border-radius: 4px; width: 26px; height: 26px; cursor: pointer; }
+  input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #334155; background: #090d16; color: #f8fafc; margin-bottom: 10px; }
+  .submit-btn { width: 100%; background: var(--accent); color: #090d16; border: 0; padding: 12px; border-radius: 8px; font-weight: 800; cursor: pointer; }
+  .invoice { background: #052e16; border: 1px solid #16a34a; padding: 14px; border-radius: 8px; margin-top: 14px; display: none; font-size: 13px; }
+  footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid #1e293b; color: #94a3b8; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span>&#9632;</span> Building Materials R Us</div>
+  <button class="cart-btn" onclick="toggleCart()">Cart (<span id="cartCount">0</span>) · A$<span id="cartTotalHdr">0.00</span></button>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>Building Materials R Us</h1>
+    <p>Direct-Import Container &amp; Pallet Building Materials Australia (Foshan / Vietnam / India)</p>
+    <div class="trust">
+      <span>&#10003; Every Voice Pty Ltd (ABN 37 696 098 218)</span>
+      <span>&#10003; Direct PayID / Bank Transfer (0% Card Surcharge)</span>
+      <span>&#10003; Support: 0439 303 839 · everyvoicedirector@outlook.com</span>
+    </div>
+  </div>
+
+  <div class="grid"><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f9731622,#0f172a);border-bottom:1px solid #334155;"><span class="sku-tag">IND-2400-1200-600</span><div class="thumb-title">600x1200mm Porcelain Tile (India)</div></div><div class="card-body"><h3>600x1200mm Porcelain Tile (India)</h3><p>600x1200mm 12mm thick porcelain tile with R10 slip rating and 2000kg/m2 strength, sourced directly from India ceramic factories.</p><div class="card-foot"><div class="price">A$184.80 <small>AUD</small></div><button class="add-btn" onclick="addToCart('IND-2400-1200-600', '600x1200mm Porcelain Tile (India)', 184.8)">+ Add to Cart</button></div></div></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f9731622,#0f172a);border-bottom:1px solid #334155;"><span class="sku-tag">CNW-2400-1200-600</span><div class="thumb-title">600x1200mm Porcelain Tile (Vietnam)</div></div><div class="card-body"><h3>600x1200mm Porcelain Tile (Vietnam)</h3><p>600x1200mm 12mm thick porcelain tile with R10 slip rating and 2000kg/m2 strength, sourced directly from Vietnam ceramic factories.</p><div class="card-foot"><div class="price">A$189.20 <small>AUD</small></div><button class="add-btn" onclick="addToCart('CNW-2400-1200-600', '600x1200mm Porcelain Tile (Vietnam)', 189.2)">+ Add to Cart</button></div></div></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f9731622,#0f172a);border-bottom:1px solid #334155;"><span class="sku-tag">CNS-2400-1200-600</span><div class="thumb-title">600x1200mm Porcelain Tile (Foshan)</div></div><div class="card-body"><h3>600x1200mm Porcelain Tile (Foshan)</h3><p>600x1200mm 12mm thick porcelain tile with R10 slip rating and 2000kg/m2 strength, sourced directly from Foshan ceramic factories.</p><div class="card-foot"><div class="price">A$203.50 <small>AUD</small></div><button class="add-btn" onclick="addToCart('CNS-2400-1200-600', '600x1200mm Porcelain Tile (Foshan)', 203.5)">+ Add to Cart</button></div></div></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f9731622,#0f172a);border-bottom:1px solid #334155;"><span class="sku-tag">BMRU-SLAB-CTN</span><div class="thumb-title">40ft Direct-Import Sintered Stone &amp; </div></div><div class="card-body"><h3>40ft Direct-Import Sintered Stone &amp; Porcelain Container Allocation</h3><p>Direct Foshan factory allocation with NATA/AS compliance pack. Wholesale container rate.</p><div class="card-foot"><div class="price">A$18,900.00 <small>AUD</small></div><button class="add-btn" onclick="addToCart('BMRU-SLAB-CTN', '40ft Direct-Import Sintered Stone &amp; Porcelain Container Allocation', 18900.0)">+ Add to Cart</button></div></div></div><div class="card"><div class="thumb" style="background:linear-gradient(135deg,#f9731622,#0f172a);border-bottom:1px solid #334155;"><span class="sku-tag">CN-20FT-2026-STD</span><div class="thumb-title">20ft Standard Shipping Container</div></div><div class="card-body"><h3>20ft Standard Shipping Container</h3><p>20ft standard shipping container in good condition with full container load freight from China to Brisbane, Australia.</p><div class="card-foot"><div class="price">A$46,200.00 <small>AUD</small></div><button class="add-btn" onclick="addToCart('CN-20FT-2026-STD', '20ft Standard Shipping Container', 46200.0)">+ Add to Cart</button></div></div></div></div>
+
+  <footer>
+    <p>Orders settle to Every Voice Pty Ltd (ABN 37 696 098 218) (Macquarie Business Banking) and dispatch after funds clear &amp; email policy verification.</p>
+    <p><strong>Customer Support:</strong> 0439 303 839 · everyvoicedirector@outlook.com</p>
+    <details style="margin-top:10px;background:#111827;padding:12px;border-radius:8px;border:1px solid #1f2937;">
+      <summary style="cursor:pointer;font-weight:600;color:#e2e8f0;">Legal Policies: Return &amp; Refund Policy (ACL) · Terms of Sale · Privacy · Shipping</summary>
+      <div style="margin-top:10px;line-height:1.5;font-size:12px;color:#cbd5e1;">
+        <p><strong>1. Australian Consumer Law (ACL) &amp; Returns:</strong> Operated by Every Voice Pty Ltd (ABN 37 696 098 218). Our goods come with guarantees that cannot be excluded under the Australian Consumer Law. You are entitled to a replacement or refund for a major failure and compensation for any other reasonably foreseeable loss or damage. Change-of-mind cancellations are not accepted once an order has been verified and dispatched to our supplier; any discretionary change-of-mind return requires delivery first, unopened original packaging, and prior written approval.</p>
+        <p><strong>2. Terms of Sale:</strong> All prices are in Australian Dollars (AUD). Orders are confirmed only after cleared PayID/Direct Bank Deposit funds and customer email policy verification.</p>
+        <p><strong>3. Shipping &amp; Lead Times:</strong> Australia-wide commercial delivery. Tracking details are emailed upon dispatch.</p>
+        <p><strong>4. Privacy Policy (Australian Privacy Principles):</strong> We collect only the contact and delivery details needed to issue invoices, verify orders, and arrange shipping. We never sell customer data.</p>
+      </div>
+    </details>
+  </footer>
+</div>
+
+<div class="drawer" id="cartDrawer">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+    <h2 style="margin:0;">Your Cart</h2>
+    <button class="qty-btn" onclick="toggleCart()">&times;</button>
+  </div>
+  <div id="cartItems"><p style="color:#94a3b8;">Your cart is empty.</p></div>
+  <div style="margin:14px 0;font-size:18px;font-weight:700;">Total (AUD): A$<span id="cartTotal">0.00</span></div>
+  <form onsubmit="placeOrder(event)">
+    <input id="customer_name" placeholder="Full Name / Business Name" required>
+    <input id="customer_email" type="email" placeholder="Email for Invoice & Verification" required>
+    <input id="shipping_address" placeholder="Delivery Address (Australia)" required>
+    <label style="display:flex;gap:8px;align-items:flex-start;margin-bottom:12px;font-size:12px;color:#cbd5e1;">
+      <input id="policy_agree" type="checkbox" style="width:auto;margin:3px 0 0;" required>
+      <span>I agree to the Return &amp; Dispatch Policy (no change-of-mind cancellations once dispatched to supplier; ACL returns apply after delivery) and will confirm via email.</span>
+    </label>
+    <button class="submit-btn" type="submit">Checkout with PayID / Bank Transfer</button>
+  </form>
+  <div id="invoiceBox" class="invoice"></div>
+</div>
+
+<script>
+const cart = [];
+function toggleCart() {
+  document.getElementById('cartDrawer').classList.toggle('open');
+}
+function addToCart(sku, name, price) {
+  const found = cart.find(i => i.sku === sku);
+  if (found) found.qty += 1;
+  else cart.push({ sku, name, price, qty: 1 });
+  renderCart();
+  document.getElementById('cartDrawer').classList.add('open');
+}
+function updateQty(idx, delta) {
+  cart[idx].qty += delta;
+  if (cart[idx].qty <= 0) cart.splice(idx, 1);
+  renderCart();
+}
+function renderCart() {
+  const count = cart.reduce((s, i) => s + i.qty, 0);
+  const total = cart.reduce((s, i) => s + i.qty * i.price, 0);
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartTotalHdr').textContent = total.toFixed(2);
+  document.getElementById('cartTotal').textContent = total.toFixed(2);
+  const el = document.getElementById('cartItems');
+  if (!cart.length) { el.innerHTML = '<p style="color:#94a3b8;">Your cart is empty.</p>'; return; }
+  el.innerHTML = cart.map((item, idx) =>
+    '<div class="cart-item"><div><strong>' + item.name + '</strong><br><small>A$' + item.price.toFixed(2) + '</small></div>' +
+    '<div><button class="qty-btn" onclick="updateQty(' + idx + ',-1)">-</button> ' + item.qty +
+    ' <button class="qty-btn" onclick="updateQty(' + idx + ',1)">+</button></div></div>'
+  ).join('');
+}
+async function placeOrder(e) {
+  e.preventDefault();
+  if (!cart.length) { alert('Add at least one item to your cart.'); return; }
+  const res = await fetch('/api/orders', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      store_slug: 'building-materials-r-us',
+      items: cart.map(i => ({ sku: i.sku, qty: i.qty })),
+      sku: cart[0].sku,
+      qty: cart[0].qty,
+      customer_name: document.getElementById('customer_name').value,
+      customer_email: document.getElementById('customer_email').value,
+      shipping_address: document.getElementById('shipping_address').value
+    })
+  });
+  const data = await res.json();
+  const box = document.getElementById('invoiceBox');
+  box.style.display = 'block';
+  box.innerHTML = '<strong>Order ' + data.order_ref + ' Confirmed</strong><br>' +
+    'Total Due: A$' + Number(data.total_aud).toFixed(2) + '<br>' +
+    'PayID: ' + data.bank.bank_payid + '<br>' +
+    'BSB: ' + data.bank.bank_bsb + ' · Acc: ' + data.bank.bank_account_number + '<br>' +
+    'Verify Policy: <a href="' + data.verify_url + '" style="color:#86efac;">Click to verify</a>';
+}
+</script>
+</body>
+</html>
