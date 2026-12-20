@@ -40,7 +40,7 @@
     <div class="card"><div><span class="pill live">Live Public</span><h3>CleanForce Australia (Catalog)</h3><small>website-roan-seven-88.vercel.app</small></div><div class="links"><a class="btn" href="https://website-roan-seven-88.vercel.app">Open Site &rarr;</a></div></div>
   </div>
 
-  <h2>61 ACL-Compliant Storefronts (Static / Zero-RAM)</h2>
+  <h2>60 B2B Commercial Storefronts (Static / Zero-RAM)</h2>
   <div class="grid" id="storeGrid"></div>
 </div>
 <script>
@@ -110,9 +110,9 @@ const grid = document.getElementById('storeGrid');
 stores.forEach(([slug, name]) => {
   const el = document.createElement('div');
   el.className = 'card';
-  el.innerHTML = '<div><span class="pill ready">Built · ACL Ready</span><h3>' + name + '</h3><small>sites/' + slug + '.html</small></div>' +
+  el.innerHTML = '<div><span class="pill ready">B2B · Live Ready</span><h3>' + name + '</h3><small>sites/' + slug + '.html</small></div>' +
     '<div class="links">' +
-    '<a class="btn" href="sites/' + slug + '.html">Preview Static</a>' +
+    '<a class="btn" href="sites/' + slug + '.html">Open B2B Store &rarr;</a>' +
     '<a class="btn sec" href="http://127.0.0.1:8890/store/' + slug + '">Live Hub</a>' +
     '</div>';
   grid.appendChild(el);
