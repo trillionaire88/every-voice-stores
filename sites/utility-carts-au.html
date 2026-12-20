@@ -304,6 +304,7 @@ footer p{margin:0 0 8px}
         <p>PayID: 0439303839</p>
         <p>BSB: 014271</p>
         <p>Account: 665757286</p>
+        <p>Stripe Invoice: AUD (No GST added)</p>
       </div>
     </div>
     <details class="policy">
@@ -317,7 +318,7 @@ footer p{margin:0 0 8px}
     </details>
     <div class="legal">
       <span>&copy; VoltCarts Australia &middot; Every Voice Pty Ltd (ABN 37 696 098 218)</span>
-      <span>Prices in AUD &middot; No GST charged</span>
+      <span>Prices in AUD &middot; Not registered for GST &mdash; no GST added</span>
       
     </div>
   </div>
@@ -430,5 +431,6 @@ async function sendInquiry(e){e.preventDefault();
  btn.disabled=false;}
 
 </script>
+<script src="../stripe-checkout.js" defer></script>
 </body>
 </html>

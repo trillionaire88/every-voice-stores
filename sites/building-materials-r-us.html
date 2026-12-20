@@ -64,11 +64,12 @@
   <footer>
     <p>Orders settle to Every Voice Pty Ltd (ABN 37 696 098 218) (Macquarie Business Banking) and dispatch after funds clear &amp; email policy verification.</p>
     <p><strong>Customer Support:</strong> 0439 303 839 · everyvoicedirector@outlook.com</p>
+    <p><strong>GST Status:</strong> Every Voice Pty Ltd (ABN 37 696 098 218) &middot; Not registered for GST &mdash; no GST added. Stripe Invoice (AUD, No GST) &amp; PayID/Bank Transfer accepted.</p>
     <details style="margin-top:10px;background:#111827;padding:12px;border-radius:8px;border:1px solid #1f2937;">
       <summary style="cursor:pointer;font-weight:600;color:#e2e8f0;">Legal Policies: Return &amp; Refund Policy (ACL) · Terms of Sale · Privacy · Shipping</summary>
       <div style="margin-top:10px;line-height:1.5;font-size:12px;color:#cbd5e1;">
         <p><strong>1. Australian Consumer Law (ACL) &amp; Returns:</strong> Operated by Every Voice Pty Ltd (ABN 37 696 098 218). Our goods come with guarantees that cannot be excluded under the Australian Consumer Law. You are entitled to a replacement or refund for a major failure and compensation for any other reasonably foreseeable loss or damage. Change-of-mind cancellations are not accepted once an order has been verified and dispatched to our supplier; any discretionary change-of-mind return requires delivery first, unopened original packaging, and prior written approval.</p>
-        <p><strong>2. Terms of Sale:</strong> All prices are in Australian Dollars (AUD). Orders are confirmed only after cleared PayID/Direct Bank Deposit funds and customer email policy verification.</p>
+        <p><strong>2. Terms of Sale:</strong> All prices are in Australian Dollars (AUD). Every Voice Pty Ltd (ABN 37 696 098 218) is not registered for GST — no GST added (invoices are not labelled Tax Invoice). Orders are confirmed only after cleared Stripe Invoice or PayID/Direct Bank Deposit funds and customer email policy verification.</p>
         <p><strong>3. Shipping &amp; Lead Times:</strong> Australia-wide commercial delivery. Tracking details are emailed upon dispatch.</p>
         <p><strong>4. Privacy Policy (Australian Privacy Principles):</strong> We collect only the contact and delivery details needed to issue invoices, verify orders, and arrange shipping. We never sell customer data.</p>
       </div>
@@ -153,5 +154,6 @@ async function placeOrder(e) {
     'Verify Policy: <a href="' + data.verify_url + '" style="color:#86efac;">Click to verify</a>';
 }
 </script>
+<script src="../stripe-checkout.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,419 @@
+{
+  "_note": "Centralized GST-free Stripe checkout config for Every Voice Pty Ltd (ABN 37 696 098 218). Never invent unconfirmed supplier prices.",
+  "merchant": {
+    "legalName": "Every Voice Pty Ltd",
+    "abn": "37 696 098 218",
+    "acn": "696 098 218",
+    "location": "Brisbane, QLD, Australia",
+    "currency": "AUD",
+    "gstRegistered": false,
+    "automaticTaxEnabled": false,
+    "gstNotice": "Not registered for GST \u2014 no GST added",
+    "invoiceNotice": "Every Voice Pty Ltd (ABN 37 696 098 218) is not registered for GST. No GST is added and invoices are not labelled Tax Invoice.",
+    "stripeAccountId": "acct_1T9EO88iKNp0KJnd",
+    "contactEmail": "everyvoicedirector@outlook.com",
+    "contactPhone": "0439 303 839",
+    "payId": "0439303839",
+    "bsb": "014271",
+    "accountNumber": "665757286"
+  },
+  "verifiedPaymentLinks": {
+    "home-record-book": {
+      "Single sample": {
+        "sku": "Single sample",
+        "productName": "Home Record Book Single sample",
+        "amountAud": 39,
+        "currency": "AUD",
+        "automaticTaxEnabled": false,
+        "stripeProductId": "prod_VqLiEyWXnoimUR",
+        "stripePriceId": "price_1Uof0s8iKNp0KJndW1g5SwLt",
+        "stripePaymentLinkId": "plink_1Uof1P8iKNp0KJndV1SbdA64",
+        "url": "https://buy.stripe.com/fZu3cpe4x6MLbfv92K0co04"
+      },
+      "25-pack": {
+        "sku": "25-pack",
+        "productName": "Home Record Book 25-pack",
+        "amountAud": 599,
+        "currency": "AUD",
+        "automaticTaxEnabled": false,
+        "stripeProductId": "prod_VqLiOqoss55Axh",
+        "stripePriceId": "price_1Uof0s8iKNp0KJndb8C9zEvR",
+        "stripePaymentLinkId": "plink_1Uof1Q8iKNp0KJndCMDGk7Ab",
+        "url": "https://buy.stripe.com/9B64gtbWpfjh5Vb3Iq0co05"
+      },
+      "50-pack": {
+        "sku": "50-pack",
+        "productName": "Home Record Book 50-pack",
+        "amountAud": 1050,
+        "currency": "AUD",
+        "automaticTaxEnabled": false,
+        "stripeProductId": "prod_VqLiqaloMvYCYG",
+        "stripePriceId": "price_1Uof0t8iKNp0KJndZtJwOsJj",
+        "stripePaymentLinkId": "plink_1Uof1R8iKNp0KJndNUF7EPip",
+        "url": "https://buy.stripe.com/8x2fZbf8Bfjh97nfr80co06"
+      }
+    }
+  },
+  "stores": {
+    "argosy-marine-au": {
+      "name": "ARGOSY PRIVEE Marine",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "smart-locks-au": {
+      "name": "AccessPro Smart Locks",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "drone-power-au": {
+      "name": "AeroCell Drone Cases",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "air-compressors-au": {
+      "name": "AirForce Compressors AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "ice-machines-au": {
+      "name": "ArcticPro Ice Machines",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "espresso-machines-au": {
+      "name": "BaristaTech Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "pressure-washers-au": {
+      "name": "BlastForce Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "building-materials-r-us": {
+      "name": "Building Materials R Us",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "celion-batteries": {
+      "name": "CELION Batteries",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "celion-concrete": {
+      "name": "CELION Concrete",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "celion-switchgear": {
+      "name": "CELION Switchgear",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "stainless-kitchens-au": {
+      "name": "ChefSteel Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "commercial-fridges-au": {
+      "name": "ChillLine Hospitality",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "cleanforce": {
+      "name": "CleanForce Australia",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "water-filtration-au": {
+      "name": "ClearTap Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "process-chillers-au": {
+      "name": "CryoFlow Chillers",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "crystal-imports-au": {
+      "name": "Crystal Imports AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "dust-extractors-au": {
+      "name": "CycloneVac Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "pneumatic-tools-au": {
+      "name": "DriveAir Framing",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "dehumidifiers-au": {
+      "name": "DryZone Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "standing-desks-au": {
+      "name": "ErgoRise Workspaces",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "cnc-lasers-au": {
+      "name": "ForgeCNC & Laser AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "coldroom-panels-au": {
+      "name": "FrostLock Cold Rooms",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "gate-openers-au": {
+      "name": "GateMaster Automation",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "auto-detailing-au": {
+      "name": "GlossLab Pro Supply",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "eco-packaging-au": {
+      "name": "GreenPack Wholesale",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "hydroponics-au": {
+      "name": "GrowGrid Hydroponics",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "trailer-parts-au": {
+      "name": "HaulMaster Axles AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "marine-hardware-au": {
+      "name": "HelmGuard Marine AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "hydraulic-press-au": {
+      "name": "IronPress Hydraulics",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "diesel-generators-au": {
+      "name": "IronVolt Generators",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "thermal-printers-au": {
+      "name": "LabelSwift Printers",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "forklift-chargers-au": {
+      "name": "LiftCharge Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "highbay-led-au": {
+      "name": "LumenMax Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "prefab-cabins-au": {
+      "name": "ModuPod Cabins AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "silicone-molds-au": {
+      "name": "MoldCraft Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "sauna-icebath-au": {
+      "name": "NordicRecovery AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "caravan-lithium-au": {
+      "name": "Outback4WD Power",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "solar-pumps-au": {
+      "name": "OutbackSolar Pumps",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "pet-automation-au": {
+      "name": "PawTech Smart Home",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "3d-print-farms-au": {
+      "name": "PrintForge Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "ro-water-au": {
+      "name": "PureFlow RO Systems",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "office-pods-au": {
+      "name": "QuietCube Pods AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "pallet-racking-au": {
+      "name": "RackPro Warehouse",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "scaffolding-au": {
+      "name": "RigSafe Aluminium",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "coffee-supply-au": {
+      "name": "RoastFlow Coffee Distribution",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "vacuum-packers-au": {
+      "name": "SealPro Packaging",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "shade-sails-au": {
+      "name": "ShadeSpan Commercial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "laser-survey-au": {
+      "name": "SiteLine Survey Gear",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "concrete-grinders-au": {
+      "name": "SlabFinish Pro",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "ultrasonic-cleaners-au": {
+      "name": "SonicBath Industrial",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "acoustic-panels-au": {
+      "name": "SoundCraft Acoustics",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "solar-inverters-au": {
+      "name": "SunGrid Off-Grid AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "pos-hardware-au": {
+      "name": "TapDesk POS Systems",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "thermal-cameras-au": {
+      "name": "ThermoScan Pro AU",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "tool-cabinets-au": {
+      "name": "VaultBox Workshop",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "utility-carts-au": {
+      "name": "VoltCarts Australia",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "ev-chargers-au": {
+      "name": "VoltFleet EV Chargers",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "security-cctv-au": {
+      "name": "WatchTower AI CCTV",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    },
+    "zyl-stone": {
+      "name": "ZYL Sintered Stone",
+      "checkoutMode": "quote_stripe_invoice",
+      "status": "awaiting_supplier_price_confirmation",
+      "links": {}
+    }
+  }
+}
