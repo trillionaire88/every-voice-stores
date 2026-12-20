@@ -1,7 +1,7 @@
 # Every Voice Pty Ltd — Store Network (llms.txt)
 Entity: Every Voice Pty Ltd (ABN 37 696 098 218), Brisbane QLD Australia
-Contact: 0439 303 839 | everyvoicedirector@outlook.com
-Payment: Direct PayID / Bank Transfer (0% card surcharge)
+Contact: 0439 303 839 | jeremy@everyvoicegroup.com
+Payment: Stripe Checkout / Stripe Invoice (Card, Apple Pay, Google Pay, or Private Bank Transfer via Stripe Invoice — No GST added, Every Voice Pty Ltd ABN 37 696 098 218)
 
 ## Flagship Direct-Import Building Materials Hub
 - Building Materials R Us: sites/building-materials-r-us.html

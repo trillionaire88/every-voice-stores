@@ -15,7 +15,7 @@
       gstNotice: "Not registered for GST — no GST added",
       invoiceNotice:
         "Every Voice Pty Ltd (ABN 37 696 098 218) is not registered for GST. No GST is added and invoices are not labelled Tax Invoice.",
-      contactEmail: "everyvoicedirector@outlook.com",
+      contactEmail: "jeremy@everyvoicegroup.com",
       contactPhone: "0439 303 839"
     },
     verifiedPaymentLinks: {
@@ -334,7 +334,7 @@
       askNote.className = "ask-note ev-stripe-ask-note";
       askNote.style.marginTop = "12px";
       askNote.textContent =
-        "Confirmed quotes can be settled securely via Stripe Invoice (AUD, no GST added — Every Voice Pty Ltd, ABN 37 696 098 218) or PayID/bank transfer.";
+        "Confirmed quotes can be settled securely via Stripe Checkout / Stripe Invoice (Card, Apple Pay, Google Pay, or Private Bank Transfer via Stripe Invoice — No GST added, Every Voice Pty Ltd ABN 37 696 098 218).";
       var askBox = askSection.querySelector(".ask") || askSection;
       askBox.appendChild(askNote);
     }
