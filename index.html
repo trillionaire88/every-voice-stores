@@ -1,137 +1,181 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-AU">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Directory of CELION and Factory Business Automation B2B storefronts, both operating under Every Voice Pty Ltd (ABN 37 696 098 218).">
-<title>Every Voice — All Websites Dashboard</title>
+<title>Every Voice Pty Ltd — Official B2B Storefront Directory</title>
+<meta name="description" content="Official B2B storefront directory for Every Voice Pty Ltd (ABN 37 696 098 218): two consolidated product superstores — CELION and Factory Business Automation.">
+<meta name="theme-color" content="#070b14">
 <style>
-  body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 28px; }
-  .wrap { max-width: 1200px; margin: 0 auto; }
-  h1 { margin: 0 0 6px; }
-  p.sub { color: #94a3b8; margin: 0 0 22px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-bottom: 28px; }
-  .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; }
-  .card h3 { margin: 0 0 6px; font-size: 16px; }
-  .card small { color: #94a3b8; }
-  .pill { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; margin-bottom: 10px; }
-  .live { background: #14532d; color: #86efac; }
-  .ready { background: #1e3a8a; color: #93c5fd; }
-  .links { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
-  a.btn { background: #0284c7; color: #fff; text-decoration: none; padding: 6px 11px; border-radius: 6px; font-size: 12px; font-weight: 600; }
-  a.btn.sec { background: #334155; }
-  .bar { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 14px 18px; margin-bottom: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+:root{
+  --bg:#070b14;--panel:#101a2e;--panel-deep:#0c1424;--line:rgba(148,163,184,.18);
+  --line-soft:rgba(148,163,184,.1);--text:#eef3fb;--muted:#a7b7cd;--dim:#7f93b0;
+  --gold:#d8b46a;--gold-bright:#ecd29a;--teal:#5fd1c1;--radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;color:var(--text);line-height:1.6;
+  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(1100px 540px at 8% -10%,rgba(216,180,106,.11),transparent 60%),
+    radial-gradient(950px 540px at 96% 0%,rgba(95,209,193,.075),transparent 55%),
+    linear-gradient(180deg,#070b14 0%,#080e1a 55%,#070b14 100%);
+}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:clamp(22px,4vw,52px) clamp(16px,3vw,32px) 44px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:clamp(34px,6vw,64px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
+  border:1px solid rgba(216,180,106,.55);background:linear-gradient(160deg,rgba(216,180,106,.22),rgba(216,180,106,.04));
+  color:var(--gold-bright);font-weight:800;font-size:13px;letter-spacing:.08em}
+.brand-copy{display:flex;flex-direction:column;line-height:1.25}
+.brand-copy strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--text)}
+.brand-copy span{font-size:12px;color:var(--dim)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid var(--line);
+  border-radius:999px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block;box-shadow:0 0 12px rgba(95,209,193,.7)}
+.hero{max-width:820px;margin-bottom:26px}
+.eyebrow{margin:0 0 12px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0 0 14px;font-size:clamp(32px,5.6vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:750}
+h1 em{font-style:normal;color:var(--gold-bright)}
+.hero p{margin:0;color:var(--muted);font-size:clamp(15px,1.8vw,17.5px);max-width:70ch}
+.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 34px;padding:16px 18px;
+  background:rgba(216,180,106,.055);border:1px solid rgba(216,180,106,.22);border-radius:14px;color:#d6deea;font-size:14.5px}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 auto;margin-top:7px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.section-head h2{margin:0;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.section-head span{font-size:12.5px;color:var(--dim)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:36px}
+.card{position:relative;display:flex;flex-direction:column;padding:clamp(22px,3vw,30px);border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--panel) 0%,var(--panel-deep) 100%);
+  border:1px solid var(--line);box-shadow:0 26px 70px rgba(0,0,0,.32);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,transparent,rgba(216,180,106,.85),transparent)}
+.card.factory::before{background:linear-gradient(90deg,transparent,rgba(95,209,193,.8),transparent)}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:18px}
+.badge{display:inline-block;padding:5px 10px;border-radius:8px;font-size:10.5px;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;line-height:1.45;
+  background:rgba(216,180,106,.1);border:1px solid rgba(216,180,106,.25);color:var(--gold-bright)}
+.card.factory .badge{background:rgba(95,209,193,.08);border-color:rgba(95,209,193,.24);color:#a9ece2}
+.idx{font-size:12px;letter-spacing:.14em;color:var(--dim);padding-top:5px}
+.card h3{margin:0 0 8px;font-size:clamp(25px,3.2vw,32px);line-height:1.1;letter-spacing:-.025em;font-weight:750}
+.desc{margin:0 0 20px;color:var(--muted);font-size:14.5px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px;padding:0}
+.stat{margin:0;padding:13px 12px;border-radius:13px;background:rgba(7,11,20,.55);border:1px solid var(--line-soft)}
+.stat dt{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);margin:0 0 5px}
+.stat dd{margin:0;font-size:clamp(20px,2.4vw,24px);font-weight:750;letter-spacing:-.02em;color:var(--text);line-height:1.15}
+.stat dd small{display:block;margin-top:4px;font-size:10.5px;font-weight:500;color:var(--dim);letter-spacing:.01em;line-height:1.35}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:auto;
+  padding:15px 20px;border-radius:13px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;
+  color:#14110a;background:linear-gradient(180deg,#ecd29a 0%,#c9a257 100%);
+  box-shadow:0 10px 30px rgba(201,162,87,.18);transition:transform .18s ease,filter .18s ease}
+.cta span{font-size:17px;line-height:1}
+.cta:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.cta:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
+.card.factory .cta{color:#071717;background:linear-gradient(180deg,#b9f2e9 0%,#64cfc0 100%);box-shadow:0 10px 30px rgba(95,209,193,.15)}
+.card.factory .cta:focus-visible{outline-color:rgba(95,209,193,.55)}
+.addr{display:grid;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted)}
+.addr .row{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
+.addr .k{min-width:118px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.addr a{color:var(--text);text-decoration:none;border-bottom:1px solid rgba(148,163,184,.3);word-break:break-all}
+.addr a:hover{border-bottom-color:var(--gold)}
+.drink{margin-top:16px;padding:13px 14px;border-radius:12px;background:rgba(95,209,193,.055);
+  border:1px solid rgba(95,209,193,.16);font-size:12.5px;color:var(--muted)}
+.drink strong{display:block;margin-bottom:4px;color:#a9ece2;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.drink p{margin:0;line-height:1.55}
+.footer{margin-top:8px;padding-top:24px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:10px}
+.footer .foot-brand{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.legal{margin:0;font-size:12.5px;line-height:1.8;color:var(--dim)}
+.legal strong{color:var(--muted);font-weight:600}
+@media (max-width:820px){.cards{grid-template-columns:1fr}.hero{max-width:none}}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr;gap:8px}
+  .stat{display:flex;align-items:baseline;gap:10px;padding:10px 12px}
+  .stat dt{margin:0;min-width:104px}
+  .stat dd{font-size:19px}
+  .stat dd small{display:inline;margin:0 0 0 4px}
+  .addr .k{min-width:100%}
+  .pill{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>CELION &amp; Factory Business Automation — both operate under Every Voice Pty Ltd (ABN 37 696 098 218)</h1>
-  <p class="sub">CELION and Factory Business Automation both operate under Every Voice Pty Ltd (ABN 37 696 098 218) &middot; Not registered for GST &mdash; no GST added &middot; Stripe Checkout &amp; Invoice config wired (stripe-config.json)</p>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">EV</div>
+      <div class="brand-copy"><strong>Every Voice Pty Ltd</strong><span>Brisbane, QLD, Australia</span></div>
+    </div>
+    <div class="pill"><i></i>Official Storefront Directory</div>
+  </header>
 
-  <div class="bar" id="hubBar" hidden>
-    <div><strong>Store &amp; Order Routing Hub:</strong> <span id="hubStatus">Checking http://127.0.0.1:8890...</span></div>
-    <div id="hubLink"></div>
+  <section class="hero">
+    <p class="eyebrow">Every Voice Pty Ltd — Official B2B Storefront Directory</p>
+    <h1>Two official superstores.<br><em>Our complete commercial range.</em></h1>
+    <p>All wholesale and commercial supply under Every Voice Pty Ltd is now presented through two consolidated storefronts. Choose a superstore to browse its full catalogue, request a quote or place an order.</p>
+  </section>
+
+  <div class="notice" role="note">
+    <div class="dot" aria-hidden="true"></div>
+    <div>All legacy single-category catalogues have been consolidated into these two official superstores so buyers can source our complete range in one place. Every legacy link redirects automatically.</div>
   </div>
 
-  <h2>Currently Live Public Websites (4)</h2>
-  <div class="grid">
-    <div class="card"><div><span class="pill live">Live Public</span><h3>Voice to Action</h3><small>voicetoaction.io</small></div><div class="links"><a class="btn" href="https://voicetoaction.io">Open Site &rarr;</a></div></div>
-    <div class="card"><div><span class="pill live">Live Public</span><h3>Sunset Watch</h3><small>moment-mirror-hub-1-ready.vercel.app</small></div><div class="links"><a class="btn" href="https://moment-mirror-hub-1-ready.vercel.app">Open Site &rarr;</a></div></div>
-    <div class="card"><div><span class="pill live">Live Public</span><h3>CELION Brand Site</h3><small>trillionaire88.github.io/celion/</small></div><div class="links"><a class="btn" href="https://trillionaire88.github.io/celion/">Open Site &rarr;</a></div></div>
-    <div class="card"><div><span class="pill live">Live Public</span><h3>CleanForce Australia (Catalog)</h3><small>website-roan-seven-88.vercel.app</small></div><div class="links"><a class="btn" href="https://website-roan-seven-88.vercel.app">Open Site &rarr;</a></div></div>
+  <div class="section-head">
+    <h2>Official Product Superstores</h2>
+    <span>2 superstores · 60 consolidated divisions · 1,330 commercial products</span>
   </div>
 
-  <h2>60 B2B Commercial Storefronts (Static / Zero-RAM)</h2>
-  <div class="grid" id="storeGrid"></div>
+  <main class="cards">
+    <article class="card celion" aria-labelledby="celion-title">
+      <div class="card-top">
+        <span class="badge">Registered business name of Every Voice Pty Ltd</span>
+        <span class="idx">01</span>
+      </div>
+      <h3 id="celion-title">CELION</h3>
+      <p class="desc">Commercial energy, building materials, refrigeration, hospitality and industrial supply — consolidated into one wholesale catalogue built for Australian trade buyers.</p>
+      <dl class="stats">
+        <div class="stat"><dt>Commercial divisions</dt><dd>31<small> commercial divisions</small></dd></div>
+        <div class="stat"><dt>Product range</dt><dd>677<small> wholesale products</small></dd></div>
+        <div class="stat"><dt>Industries served</dt><dd>15<small> buyer industry ranges</small></dd></div>
+      </dl>
+      <a class="cta" href="https://celion-b2b-store.vercel.app">Visit CELION storefront <span aria-hidden="true">→</span></a>
+      <div class="addr">
+        <div class="row"><span class="k">Storefront address</span><a href="https://celion-b2b-store.vercel.app">celion-b2b-store.vercel.app</a></div>
+        <div class="row"><span class="k">Custom domain</span><span>celionsupply.com — activating once DNS completes</span></div>
+      </div>
+      <div class="drink">
+        <strong>CELION Drink — pre-launch</strong>
+        <p>We are inviting distributor expressions of interest only. No stock is on hand, and no health or TGA claims are made.</p>
+      </div>
+    </article>
+
+    <article class="card factory" aria-labelledby="factory-title">
+      <div class="card-top">
+        <span class="badge">Registered business name of Every Voice Pty Ltd</span>
+        <span class="idx">02</span>
+      </div>
+      <h3 id="factory-title">Factory Business Automation</h3>
+      <p class="desc">Industrial machinery, workshop equipment, packaging, automation and trade supplies — consolidated into one commercial catalogue built for Australian trade buyers.</p>
+      <dl class="stats">
+        <div class="stat"><dt>Industrial divisions</dt><dd>29<small> industrial divisions</small></dd></div>
+        <div class="stat"><dt>Product range</dt><dd>653<small> commercial products</small></dd></div>
+        <div class="stat"><dt>Industries served</dt><dd>15<small> buyer industry ranges</small></dd></div>
+      </dl>
+      <a class="cta" href="https://fba-b2b-store.vercel.app">Visit Factory Business Automation storefront <span aria-hidden="true">→</span></a>
+      <div class="addr">
+        <div class="row"><span class="k">Storefront address</span><a href="https://fba-b2b-store.vercel.app">fba-b2b-store.vercel.app</a></div>
+        <div class="row"><span class="k">Custom domain</span><span>factorybusinessautomation.com — activating once DNS completes</span></div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-brand">Every Voice Pty Ltd — Official B2B Storefront Directory</div>
+    <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+  </footer>
 </div>
-<script>
-const LOCAL_HUB = location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.protocol === 'file:';
-const stores = [
-  ["acoustic-panels-au", "CELION Acoustic Panels", "CELION"],
-  ["argosy-marine-au", "CELION Marine Supply", "CELION"],
-  ["building-materials-r-us", "CELION Building Materials", "CELION"],
-  ["caravan-lithium-au", "CELION 12V Lithium & Off-Grid Power", "CELION"],
-  ["coffee-supply-au", "CELION Commercial Coffee Supply", "CELION"],
-  ["coldroom-panels-au", "CELION Cold Room Panels", "CELION"],
-  ["commercial-fridges-au", "CELION Commercial Refrigeration", "CELION"],
-  ["crystal-imports-au", "CELION Natural Crystals Wholesale", "CELION"],
-  ["dehumidifiers-au", "CELION Commercial Dehumidifiers", "CELION"],
-  ["diesel-generators-au", "CELION Diesel Generators", "CELION"],
-  ["drone-power-au", "CELION Commercial Drone Power", "CELION"],
-  ["espresso-machines-au", "CELION Commercial Espresso Machines", "CELION"],
-  ["ev-chargers-au", "CELION Commercial EV Chargers", "CELION"],
-  ["highbay-led-au", "CELION Commercial LED Lighting", "CELION"],
-  ["ice-machines-au", "CELION Commercial Ice Machines", "CELION"],
-  ["marine-hardware-au", "CELION Marine Hardware", "CELION"],
-  ["office-pods-au", "CELION Acoustic Office Pods", "CELION"],
-  ["prefab-cabins-au", "CELION Modular Cabins & Site Offices", "CELION"],
-  ["ro-water-au", "CELION Commercial RO Water Systems", "CELION"],
-  ["sauna-icebath-au", "CELION Commercial Saunas & Ice Baths", "CELION"],
-  ["security-cctv-au", "CELION Commercial CCTV & Security", "CELION"],
-  ["shade-sails-au", "CELION Commercial Shade Structures", "CELION"],
-  ["smart-locks-au", "CELION Commercial Access & Smart Locks", "CELION"],
-  ["solar-inverters-au", "CELION Off-Grid Solar Inverters", "CELION"],
-  ["solar-pumps-au", "CELION Solar Bore & Farm Pumps", "CELION"],
-  ["stainless-kitchens-au", "CELION Commercial Stainless Kitchens", "CELION"],
-  ["water-filtration-au", "CELION Commercial Water Filtration", "CELION"],
-  ["zyl-stone", "CELION Sintered Stone", "CELION"],
-  ["3d-print-farms-au", "Factory Business Automation — 3D Print Farms", "Factory Business Automation"],
-  ["air-compressors-au", "Factory Business Automation — Air Compressors", "Factory Business Automation"],
-  ["auto-detailing-au", "Factory Business Automation — Commercial Auto Detailing", "Factory Business Automation"],
-  ["cleanforce", "Factory Business Automation — Commercial Floor Scrubbers", "Factory Business Automation"],
-  ["cnc-lasers-au", "Factory Business Automation — CNC & Laser Systems", "Factory Business Automation"],
-  ["concrete-grinders-au", "Factory Business Automation — Concrete Grinders", "Factory Business Automation"],
-  ["dust-extractors-au", "Factory Business Automation — Industrial Dust Extractors", "Factory Business Automation"],
-  ["eco-packaging-au", "Factory Business Automation — Commercial Packaging Supply", "Factory Business Automation"],
-  ["forklift-chargers-au", "Factory Business Automation — Forklift Chargers", "Factory Business Automation"],
-  ["gate-openers-au", "Factory Business Automation — Commercial Gate Automation", "Factory Business Automation"],
-  ["hydraulic-press-au", "Factory Business Automation — Hydraulic Presses", "Factory Business Automation"],
-  ["hydroponics-au", "Factory Business Automation — Commercial Hydroponics", "Factory Business Automation"],
-  ["laser-survey-au", "Factory Business Automation — Laser Survey Equipment", "Factory Business Automation"],
-  ["pallet-racking-au", "Factory Business Automation — Warehouse Pallet Racking", "Factory Business Automation"],
-  ["pet-automation-au", "Factory Business Automation — Automated Pet Care Systems", "Factory Business Automation"],
-  ["pneumatic-tools-au", "Factory Business Automation — Pneumatic Trade Tools", "Factory Business Automation"],
-  ["pos-hardware-au", "Factory Business Automation — Commercial POS Hardware", "Factory Business Automation"],
-  ["pressure-washers-au", "Factory Business Automation — Commercial Pressure Washers", "Factory Business Automation"],
-  ["process-chillers-au", "Factory Business Automation — Industrial Process Chillers", "Factory Business Automation"],
-  ["scaffolding-au", "Factory Business Automation — Commercial Aluminium Scaffolding", "Factory Business Automation"],
-  ["silicone-molds-au", "Factory Business Automation — Industrial Moulding Supply", "Factory Business Automation"],
-  ["standing-desks-au", "Factory Business Automation — Commercial Workstations", "Factory Business Automation"],
-  ["thermal-cameras-au", "Factory Business Automation — Industrial Thermal Imaging", "Factory Business Automation"],
-  ["thermal-printers-au", "Factory Business Automation — Commercial Label Printers", "Factory Business Automation"],
-  ["tool-cabinets-au", "Factory Business Automation — Workshop Tool Cabinets", "Factory Business Automation"],
-  ["trailer-parts-au", "Factory Business Automation — Trailer Axles & Parts", "Factory Business Automation"],
-  ["ultrasonic-cleaners-au", "Factory Business Automation — Ultrasonic Parts Cleaners", "Factory Business Automation"],
-  ["utility-carts-au", "Factory Business Automation — Commercial Electric Utility Carts", "Factory Business Automation"],
-  ["vacuum-packers-au", "Factory Business Automation — Commercial Vacuum Packers", "Factory Business Automation"],
-  ["celion-batteries", "CELION Batteries", "CELION"],
-  ["celion-concrete", "CELION Concrete", "CELION"],
-  ["celion-switchgear", "CELION Switchgear", "CELION"]
-];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const grid = document.getElementById('storeGrid');
-stores.forEach(([slug, name, badge]) => {
-  const el = document.createElement('div');
-  el.className = 'card';
-  el.innerHTML = '<div><span class="pill ready">' + esc(badge) + '</span><h3>' + esc(name) + '</h3><small>sites/' + esc(slug) + '.html</small></div>' +
-    '<div class="links">' +
-    '<a class="btn" href="sites/' + esc(slug) + '.html">Open B2B Store &rarr;</a>' +
-    (LOCAL_HUB ? '<a class="btn sec" href="http://127.0.0.1:8890/store/' + encodeURIComponent(slug) + '">Live Hub</a>' : '') +
-    '</div>';
-  grid.appendChild(el);
-});
-if (LOCAL_HUB) {
-  const hubBar = document.getElementById('hubBar');
-  hubBar.hidden = false;
-  document.getElementById('hubLink').innerHTML = '<a class="btn" href="http://127.0.0.1:8890">Open Orders Dashboard &rarr;</a>';
-  fetch('http://127.0.0.1:8890/health').then(r => r.json()).then(() => {
-    document.getElementById('hubStatus').textContent = 'Running (http://127.0.0.1:8890)';
-    document.getElementById('hubStatus').style.color = '#86efac';
-  }).catch(() => {
-    document.getElementById('hubStatus').textContent = 'Stopped (0 MB RAM) — run "store-hub start" in terminal when taking orders';
-    document.getElementById('hubStatus').style.color = '#fcd34d';
-  });
-}
-</script>
 </body>
 </html>
