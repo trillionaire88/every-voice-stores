@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Directory of CELION and Factory Business Automation B2B storefronts, both operating under Every Voice Pty Ltd (ABN 37 696 098 218).">
 <title>Every Voice — All Websites Dashboard</title>
 <style>
   body { font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #f1f5f9; margin: 0; padding: 28px; }
@@ -24,12 +25,12 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>Every Voice Pty Ltd — Websites &amp; Stores</h1>
-  <p class="sub">Every Voice Pty Ltd (ABN 37 696 098 218) &middot; Not registered for GST &mdash; no GST added &middot; Stripe Checkout &amp; Invoice config wired (stripe-config.json)</p>
+  <h1>CELION &amp; Factory Business Automation — both operate under Every Voice Pty Ltd (ABN 37 696 098 218)</h1>
+  <p class="sub">CELION and Factory Business Automation both operate under Every Voice Pty Ltd (ABN 37 696 098 218) &middot; Not registered for GST &mdash; no GST added &middot; Stripe Checkout &amp; Invoice config wired (stripe-config.json)</p>
 
-  <div class="bar">
+  <div class="bar" id="hubBar" hidden>
     <div><strong>Store &amp; Order Routing Hub:</strong> <span id="hubStatus">Checking http://127.0.0.1:8890...</span></div>
-    <div><a class="btn" href="http://127.0.0.1:8890">Open Orders Dashboard &rarr;</a></div>
+    <div id="hubLink"></div>
   </div>
 
   <h2>Currently Live Public Websites (4)</h2>
@@ -44,86 +45,93 @@
   <div class="grid" id="storeGrid"></div>
 </div>
 <script>
+const LOCAL_HUB = location.hostname === '127.0.0.1' || location.hostname === 'localhost' || location.protocol === 'file:';
 const stores = [
-  ["argosy-marine-au", "ARGOSY PRIVEE Marine"],
-  ["smart-locks-au", "AccessPro Smart Locks"],
-  ["drone-power-au", "AeroCell Drone Cases"],
-  ["air-compressors-au", "AirForce Compressors AU"],
-  ["ice-machines-au", "ArcticPro Ice Machines"],
-  ["espresso-machines-au", "BaristaTech Commercial"],
-  ["pressure-washers-au", "BlastForce Commercial"],
-  ["building-materials-r-us", "Building Materials R Us"],
-  ["celion-batteries", "CELION Batteries"],
-  ["celion-concrete", "CELION Concrete"],
-  ["celion-switchgear", "CELION Switchgear"],
-  ["stainless-kitchens-au", "ChefSteel Commercial"],
-  ["commercial-fridges-au", "ChillLine Hospitality"],
-  ["cleanforce", "CleanForce Australia"],
-  ["water-filtration-au", "ClearTap Commercial"],
-  ["process-chillers-au", "CryoFlow Chillers"],
-  ["crystal-imports-au", "Crystal Imports AU"],
-  ["dust-extractors-au", "CycloneVac Industrial"],
-  ["pneumatic-tools-au", "DriveAir Framing"],
-  ["dehumidifiers-au", "DryZone Commercial"],
-  ["standing-desks-au", "ErgoRise Workspaces"],
-  ["cnc-lasers-au", "ForgeCNC & Laser AU"],
-  ["coldroom-panels-au", "FrostLock Cold Rooms"],
-  ["gate-openers-au", "GateMaster Automation"],
-  ["auto-detailing-au", "GlossLab Pro Supply"],
-  ["eco-packaging-au", "GreenPack Wholesale"],
-  ["hydroponics-au", "GrowGrid Hydroponics"],
-  ["trailer-parts-au", "HaulMaster Axles AU"],
-  ["marine-hardware-au", "HelmGuard Marine AU"],
-  ["hydraulic-press-au", "IronPress Hydraulics"],
-  ["diesel-generators-au", "IronVolt Generators"],
-  ["thermal-printers-au", "LabelSwift Printers"],
-  ["forklift-chargers-au", "LiftCharge Industrial"],
-  ["highbay-led-au", "LumenMax Industrial"],
-  ["prefab-cabins-au", "ModuPod Cabins AU"],
-  ["silicone-molds-au", "MoldCraft Industrial"],
-  ["sauna-icebath-au", "NordicRecovery AU"],
-  ["caravan-lithium-au", "Outback4WD Power"],
-  ["solar-pumps-au", "OutbackSolar Pumps"],
-  ["pet-automation-au", "PawTech Smart Home"],
-  ["3d-print-farms-au", "PrintForge Industrial"],
-  ["ro-water-au", "PureFlow RO Systems"],
-  ["office-pods-au", "QuietCube Pods AU"],
-  ["pallet-racking-au", "RackPro Warehouse"],
-  ["scaffolding-au", "RigSafe Aluminium"],
-  ["coffee-supply-au", "RoastFlow Coffee Distribution"],
-  ["vacuum-packers-au", "SealPro Packaging"],
-  ["shade-sails-au", "ShadeSpan Commercial"],
-  ["laser-survey-au", "SiteLine Survey Gear"],
-  ["concrete-grinders-au", "SlabFinish Pro"],
-  ["ultrasonic-cleaners-au", "SonicBath Industrial"],
-  ["acoustic-panels-au", "SoundCraft Acoustics"],
-  ["solar-inverters-au", "SunGrid Off-Grid AU"],
-  ["pos-hardware-au", "TapDesk POS Systems"],
-  ["thermal-cameras-au", "ThermoScan Pro AU"],
-  ["tool-cabinets-au", "VaultBox Workshop"],
-  ["utility-carts-au", "VoltCarts Australia"],
-  ["ev-chargers-au", "VoltFleet EV Chargers"],
-  ["security-cctv-au", "WatchTower AI CCTV"],
-  ["zyl-stone", "ZYL Sintered Stone"]
+  ["acoustic-panels-au", "CELION Acoustic Panels", "CELION"],
+  ["argosy-marine-au", "CELION Marine Supply", "CELION"],
+  ["building-materials-r-us", "CELION Building Materials", "CELION"],
+  ["caravan-lithium-au", "CELION 12V Lithium & Off-Grid Power", "CELION"],
+  ["coffee-supply-au", "CELION Commercial Coffee Supply", "CELION"],
+  ["coldroom-panels-au", "CELION Cold Room Panels", "CELION"],
+  ["commercial-fridges-au", "CELION Commercial Refrigeration", "CELION"],
+  ["crystal-imports-au", "CELION Natural Crystals Wholesale", "CELION"],
+  ["dehumidifiers-au", "CELION Commercial Dehumidifiers", "CELION"],
+  ["diesel-generators-au", "CELION Diesel Generators", "CELION"],
+  ["drone-power-au", "CELION Commercial Drone Power", "CELION"],
+  ["espresso-machines-au", "CELION Commercial Espresso Machines", "CELION"],
+  ["ev-chargers-au", "CELION Commercial EV Chargers", "CELION"],
+  ["highbay-led-au", "CELION Commercial LED Lighting", "CELION"],
+  ["ice-machines-au", "CELION Commercial Ice Machines", "CELION"],
+  ["marine-hardware-au", "CELION Marine Hardware", "CELION"],
+  ["office-pods-au", "CELION Acoustic Office Pods", "CELION"],
+  ["prefab-cabins-au", "CELION Modular Cabins & Site Offices", "CELION"],
+  ["ro-water-au", "CELION Commercial RO Water Systems", "CELION"],
+  ["sauna-icebath-au", "CELION Commercial Saunas & Ice Baths", "CELION"],
+  ["security-cctv-au", "CELION Commercial CCTV & Security", "CELION"],
+  ["shade-sails-au", "CELION Commercial Shade Structures", "CELION"],
+  ["smart-locks-au", "CELION Commercial Access & Smart Locks", "CELION"],
+  ["solar-inverters-au", "CELION Off-Grid Solar Inverters", "CELION"],
+  ["solar-pumps-au", "CELION Solar Bore & Farm Pumps", "CELION"],
+  ["stainless-kitchens-au", "CELION Commercial Stainless Kitchens", "CELION"],
+  ["water-filtration-au", "CELION Commercial Water Filtration", "CELION"],
+  ["zyl-stone", "CELION Sintered Stone", "CELION"],
+  ["3d-print-farms-au", "Factory Business Automation — 3D Print Farms", "Factory Business Automation"],
+  ["air-compressors-au", "Factory Business Automation — Air Compressors", "Factory Business Automation"],
+  ["auto-detailing-au", "Factory Business Automation — Commercial Auto Detailing", "Factory Business Automation"],
+  ["cleanforce", "Factory Business Automation — Commercial Floor Scrubbers", "Factory Business Automation"],
+  ["cnc-lasers-au", "Factory Business Automation — CNC & Laser Systems", "Factory Business Automation"],
+  ["concrete-grinders-au", "Factory Business Automation — Concrete Grinders", "Factory Business Automation"],
+  ["dust-extractors-au", "Factory Business Automation — Industrial Dust Extractors", "Factory Business Automation"],
+  ["eco-packaging-au", "Factory Business Automation — Commercial Packaging Supply", "Factory Business Automation"],
+  ["forklift-chargers-au", "Factory Business Automation — Forklift Chargers", "Factory Business Automation"],
+  ["gate-openers-au", "Factory Business Automation — Commercial Gate Automation", "Factory Business Automation"],
+  ["hydraulic-press-au", "Factory Business Automation — Hydraulic Presses", "Factory Business Automation"],
+  ["hydroponics-au", "Factory Business Automation — Commercial Hydroponics", "Factory Business Automation"],
+  ["laser-survey-au", "Factory Business Automation — Laser Survey Equipment", "Factory Business Automation"],
+  ["pallet-racking-au", "Factory Business Automation — Warehouse Pallet Racking", "Factory Business Automation"],
+  ["pet-automation-au", "Factory Business Automation — Automated Pet Care Systems", "Factory Business Automation"],
+  ["pneumatic-tools-au", "Factory Business Automation — Pneumatic Trade Tools", "Factory Business Automation"],
+  ["pos-hardware-au", "Factory Business Automation — Commercial POS Hardware", "Factory Business Automation"],
+  ["pressure-washers-au", "Factory Business Automation — Commercial Pressure Washers", "Factory Business Automation"],
+  ["process-chillers-au", "Factory Business Automation — Industrial Process Chillers", "Factory Business Automation"],
+  ["scaffolding-au", "Factory Business Automation — Commercial Aluminium Scaffolding", "Factory Business Automation"],
+  ["silicone-molds-au", "Factory Business Automation — Industrial Moulding Supply", "Factory Business Automation"],
+  ["standing-desks-au", "Factory Business Automation — Commercial Workstations", "Factory Business Automation"],
+  ["thermal-cameras-au", "Factory Business Automation — Industrial Thermal Imaging", "Factory Business Automation"],
+  ["thermal-printers-au", "Factory Business Automation — Commercial Label Printers", "Factory Business Automation"],
+  ["tool-cabinets-au", "Factory Business Automation — Workshop Tool Cabinets", "Factory Business Automation"],
+  ["trailer-parts-au", "Factory Business Automation — Trailer Axles & Parts", "Factory Business Automation"],
+  ["ultrasonic-cleaners-au", "Factory Business Automation — Ultrasonic Parts Cleaners", "Factory Business Automation"],
+  ["utility-carts-au", "Factory Business Automation — Commercial Electric Utility Carts", "Factory Business Automation"],
+  ["vacuum-packers-au", "Factory Business Automation — Commercial Vacuum Packers", "Factory Business Automation"],
+  ["celion-batteries", "CELION Batteries", "CELION"],
+  ["celion-concrete", "CELION Concrete", "CELION"],
+  ["celion-switchgear", "CELION Switchgear", "CELION"]
 ];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const grid = document.getElementById('storeGrid');
-stores.forEach(([slug, name]) => {
+stores.forEach(([slug, name, badge]) => {
   const el = document.createElement('div');
   el.className = 'card';
-  el.innerHTML = '<div><span class="pill ready">B2B · Live Ready</span><h3>' + name + '</h3><small>sites/' + slug + '.html</small></div>' +
+  el.innerHTML = '<div><span class="pill ready">' + esc(badge) + '</span><h3>' + esc(name) + '</h3><small>sites/' + esc(slug) + '.html</small></div>' +
     '<div class="links">' +
-    '<a class="btn" href="sites/' + slug + '.html">Open B2B Store &rarr;</a>' +
-    '<a class="btn sec" href="http://127.0.0.1:8890/store/' + slug + '">Live Hub</a>' +
+    '<a class="btn" href="sites/' + esc(slug) + '.html">Open B2B Store &rarr;</a>' +
+    (LOCAL_HUB ? '<a class="btn sec" href="http://127.0.0.1:8890/store/' + encodeURIComponent(slug) + '">Live Hub</a>' : '') +
     '</div>';
   grid.appendChild(el);
 });
-fetch('http://127.0.0.1:8890/health').then(r => r.json()).then(() => {
-  document.getElementById('hubStatus').textContent = 'Running (http://127.0.0.1:8890)';
-  document.getElementById('hubStatus').style.color = '#86efac';
-}).catch(() => {
-  document.getElementById('hubStatus').textContent = 'Stopped (0 MB RAM) — run "store-hub start" in terminal when taking orders';
-  document.getElementById('hubStatus').style.color = '#fcd34d';
-});
+if (LOCAL_HUB) {
+  const hubBar = document.getElementById('hubBar');
+  hubBar.hidden = false;
+  document.getElementById('hubLink').innerHTML = '<a class="btn" href="http://127.0.0.1:8890">Open Orders Dashboard &rarr;</a>';
+  fetch('http://127.0.0.1:8890/health').then(r => r.json()).then(() => {
+    document.getElementById('hubStatus').textContent = 'Running (http://127.0.0.1:8890)';
+    document.getElementById('hubStatus').style.color = '#86efac';
+  }).catch(() => {
+    document.getElementById('hubStatus').textContent = 'Stopped (0 MB RAM) — run "store-hub start" in terminal when taking orders';
+    document.getElementById('hubStatus').style.color = '#fcd34d';
+  });
+}
 </script>
 </body>
 </html>
