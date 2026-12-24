@@ -5,43 +5,167 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Factory Business Automation — CNC &amp; Laser Systems | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://fba-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://fba-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://factorybusinessautomation.com/#catalogue">
+<link rel="canonical" href="https://factorybusinessautomation.com/#catalogue">
 <meta name="description" content="CNC &amp; Laser Systems has moved to Factory Business Automation. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;
+  --surface:#0e1729;
+  --surface-2:#0b1322;
+  --line:rgba(148,163,184,.16);
+  --line-strong:rgba(148,163,184,.26);
+  --text:#f1f5fb;
+  --muted:#b4c1d6;
+  --subtle:#93a3bd;
+  --gold:#e0bf7c;
+  --gold-deep:#c9a257;
+  --ink:#14110a;
+  --radius:18px;
+  --focus:0 0 0 3px #070b14,0 0 0 6px #e0bf7c;
+}
+*,*::before,*::after{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,48px) clamp(14px,4vw,32px);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  color:var(--text);line-height:1.6;font-size:16px;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(224,191,124,.11),transparent 62%),
+    radial-gradient(700px 420px at 100% 110%,rgba(56,89,150,.14),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;border-radius:10px;
+  background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none;font-size:14px}
+.skip:focus{top:12px;outline:none;box-shadow:var(--focus)}
+
+.card{
+  position:relative;width:min(640px,100%);
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 30px 80px -20px rgba(0,0,0,.6);
+  overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-deep) 80%,transparent)}
+
+.head{padding:clamp(28px,6vw,48px) clamp(20px,5.5vw,48px) 0;text-align:left}
+.brandrow{display:flex;align-items:center;gap:12px;margin:0 0 clamp(22px,4vw,30px)}
+.mark{flex:0 0 auto;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;
+  border:1px solid rgba(224,191,124,.38);background:rgba(224,191,124,.08);
+  color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.06em}
+.eyebrow{margin:0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;line-height:1.45}
+
+.status{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;padding:5px 11px 5px 9px;
+  border-radius:999px;border:1px solid var(--line-strong);background:rgba(255,255,255,.03);
+  font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.dot{width:8px;height:8px;border-radius:50%;background:#5fd39a;box-shadow:0 0 0 0 rgba(95,211,154,.55);
+  animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,211,154,.5)}100%{box-shadow:0 0 0 9px rgba(95,211,154,0)}}
+
+h1{margin:0;font-size:clamp(26px,5.4vw,36px);font-weight:750;letter-spacing:-.022em;line-height:1.12;text-wrap:balance}
+h1 span{display:block;margin-top:10px;font-size:clamp(15px,2.6vw,17px);font-weight:500;color:var(--muted);letter-spacing:0;line-height:1.4}
+.lede{margin:18px 0 0;color:var(--muted);font-size:clamp(15px,2.4vw,16px);max-width:52ch}
+
+.body{padding:clamp(22px,4.5vw,32px) clamp(20px,5.5vw,48px) clamp(26px,5vw,40px)}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;
+  padding:15px 22px;border-radius:12px;border:0;
+  background:linear-gradient(180deg,#efd6a0,var(--gold-deep));color:var(--ink);
+  text-decoration:none;font-weight:800;font-size:15.5px;letter-spacing:.005em;line-height:1.3;text-align:center;
+  box-shadow:0 12px 30px -8px rgba(201,162,87,.35),0 1px 0 rgba(255,255,255,.35) inset;
+  transition:transform .15s ease,filter .15s ease,box-shadow .15s ease;
+}
+.btn:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn:active{transform:translateY(0)}
+.btn:focus-visible{outline:none;box-shadow:var(--focus)}
+.btn .arrow{transition:transform .15s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+.note{margin:12px 0 0;font-size:13px;color:var(--subtle);text-align:center}
+
+.trade{margin-top:clamp(24px,4.5vw,32px);padding:clamp(18px,3.5vw,24px);
+  border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025)}
+.trade h2{margin:0 0 4px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade p{margin:0 0 16px;font-size:14.5px;color:var(--muted)}
+.contacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.contacts a{
+  display:flex;flex-direction:column;gap:2px;min-height:48px;padding:12px 14px;border-radius:10px;
+  border:1px solid var(--line-strong);background:rgba(7,11,20,.45);
+  color:var(--text);text-decoration:none;transition:border-color .15s ease,background-color .15s ease;
+}
+.contacts a:hover{border-color:rgba(224,191,124,.55);background:rgba(224,191,124,.06)}
+.contacts a:focus-visible{outline:none;box-shadow:var(--focus)}
+.contacts .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--subtle);font-weight:600}
+.contacts .v{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+
+.legal{margin:0;padding:clamp(16px,3.5vw,22px) clamp(20px,5.5vw,48px);
+  border-top:1px solid var(--line);background:rgba(0,0,0,.18);
+  font-size:12px;color:var(--subtle);line-height:1.75}
+.legal strong{color:var(--muted);font-weight:600}
+.sep{opacity:.5;padding:0 .15em}
+
+@media (max-width:520px){
+  .contacts{grid-template-columns:1fr}
+}
+@media (max-width:360px){
+  body{padding:12px 10px}
+  .brandrow{gap:10px}
+  .mark{width:34px;height:34px;font-size:12px}
+  .eyebrow{font-size:10px;letter-spacing:.12em}
+  .btn{font-size:14.5px;padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn:hover,.btn:hover .arrow{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.contacts a{border:2px solid ButtonText}
+  .card::before{display:none}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .card{box-shadow:none;border-color:#999;background:#fff}
+  .lede,.note,.legal,.trade p,h1 span{color:#222}
+}
 </style>
-<script>window.location.replace("https://fba-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://factorybusinessautomation.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>Factory Business Automation<span>CNC &amp; Laser Systems</span></h1>
-  <p>This catalogue is now part of Factory Business Automation. You are being redirected automatically.</p>
-  <a class="btn" href="https://fba-b2b-store.vercel.app/#catalogue">Open Factory Business Automation catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
-  <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="card" aria-labelledby="title">
+  <header class="head">
+    <div class="brandrow">
+      <span class="mark" aria-hidden="true">Fab Biz Auto</span>
+      <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
+    </div>
+    <p class="status" role="status"><span class="dot" aria-hidden="true"></span>Redirecting to new catalogue</p>
+    <h1 id="title">Factory Business Automation<span>CNC &amp; Laser Systems</span></h1>
+    <p class="lede">This catalogue is now part of Factory Business Automation. You are being redirected automatically.</p>
+  </header>
+
+  <div class="body">
+    <a class="btn" href="https://factorybusinessautomation.com/#catalogue">Open Factory Business Automation catalogue <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="note">If nothing happens, tap the button above.</p>
+
+    <section class="trade" aria-labelledby="trade-title">
+      <h2 id="trade-title">Trade &amp; wholesale enquiries</h2>
+      <p>For trade pricing, volume orders or a formal quote, contact our Brisbane team directly.</p>
+      <ul class="contacts">
+        <li><a href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20enquiry%20%E2%80%94%20CNC%20%26%20Laser%20Systems"><span class="k">Email</span><span class="v">jeremy@everyvoicegroup.com</span></a></li>
+        <li><a href="tel:+61439303839"><span class="k">Phone</span><span class="v">0439 303 839</span></a></li>
+      </ul>
+    </section>
+  </div>
+
+  <footer>
+    <p class="legal"><strong>Every Voice Pty Ltd</strong><span class="sep"> · </span>ABN 37 696 098 218<span class="sep"> · </span>ACN 696 098 218<span class="sep"> · </span>Brisbane, QLD, Australia<span class="sep"> · </span>Not registered for GST — no GST added<span class="sep"> · </span>jeremy@everyvoicegroup.com<span class="sep"> · </span>0439 303 839</p>
+  </footer>
 </main>
 </body>
 </html>

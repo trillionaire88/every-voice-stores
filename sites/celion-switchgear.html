@@ -5,43 +5,190 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELION — Switchgear &amp; Electrical | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://celion-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://celion-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://celionsupply.com/#catalogue">
+<link rel="canonical" href="https://celionsupply.com/#catalogue">
 <meta name="description" content="Switchgear &amp; Electrical has moved to CELION. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
+<meta name="format-detection" content="telephone=no">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;
+  --surface:#0e1729;
+  --surface-2:#0b1322;
+  --line:rgba(148,163,184,.16);
+  --line-strong:rgba(148,163,184,.26);
+  --ink:#f1f5fb;
+  --ink-2:#b4c2d6;
+  --ink-3:#8b9cb6;
+  --gold:#d8b46a;
+  --gold-hi:#ecd29a;
+  --gold-lo:#c9a257;
+  --focus:#f3d68f;
+  --radius:18px;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,48px) clamp(14px,4vw,32px);
+  font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--ink);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1100px 520px at 50% -12%,rgba(216,180,106,.11),transparent 62%),
+    radial-gradient(800px 600px at 110% 110%,rgba(59,92,150,.10),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:-9999px;top:12px;z-index:10;padding:10px 16px;border-radius:10px;
+  background:var(--gold-hi);color:#14110a;font-weight:700;text-decoration:none}
+.skip:focus{left:12px}
+.shell{width:min(640px,100%)}
+
+/* Brand bar */
+.brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  margin:0 0 14px;padding:0 4px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.brandbar .mark{display:inline-flex;align-items:center;gap:10px;color:var(--ink-2)}
+.brandbar .mark i{display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--gold);
+  box-shadow:0 0 0 3px rgba(216,180,106,.16)}
+
+/* Card */
+.card{position:relative;overflow:hidden;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 30px 80px rgba(0,0,0,.45)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hi) 50%,var(--gold) 80%,transparent);opacity:.85}
+.card-body{padding:clamp(28px,6vw,52px) clamp(20px,5.5vw,48px) clamp(24px,5vw,40px)}
+
+.eyebrow{margin:0 0 18px;font-size:11px;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{margin:0;font-size:clamp(30px,6.4vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.05;color:var(--ink)}
+h1 span{display:block;margin-top:12px;font-size:clamp(16px,2.8vw,19px);font-weight:500;letter-spacing:-.005em;line-height:1.35;color:var(--ink-2)}
+.lede{margin:20px 0 0;max-width:46ch;color:var(--ink-2);font-size:clamp(15px,2.2vw,16.5px);line-height:1.65}
+
+.status{display:inline-flex;align-items:center;gap:10px;margin:22px 0 0;padding:7px 14px 7px 12px;
+  border:1px solid var(--line-strong);border-radius:999px;background:rgba(255,255,255,.02);
+  font-size:12.5px;font-weight:600;color:var(--ink-2)}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none;
+  animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.8)}}
+
+/* Primary CTA */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;margin-top:28px;
+  padding:15px 22px;border-radius:12px;border:1px solid rgba(255,236,190,.35);
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:#14110a;
+  text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.005em;
+  box-shadow:0 10px 30px rgba(201,162,87,.2),0 1px 0 rgba(255,255,255,.35) inset;
+  transition:transform .15s ease,box-shadow .15s ease,filter .15s ease}
+.btn:hover{filter:brightness(1.05);transform:translateY(-1px);box-shadow:0 14px 36px rgba(201,162,87,.28),0 1px 0 rgba(255,255,255,.35) inset}
+.btn:active{transform:translateY(0)}
+.btn .arrow{transition:transform .15s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+.note{margin:12px 0 0;font-size:13px;color:var(--ink-3);text-align:center}
+
+/* Trade / wholesale pathway */
+.trade{margin-top:clamp(28px,5vw,36px);padding:clamp(20px,4vw,26px);
+  border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.018)}
+.trade h2{margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.trade p{margin:8px 0 0;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.contact a{display:flex;flex-direction:column;gap:2px;min-height:64px;padding:12px 16px;border-radius:12px;
+  border:1px solid var(--line-strong);background:rgba(7,11,20,.45);color:var(--ink);text-decoration:none;
+  transition:border-color .15s ease,background-color .15s ease}
+.contact a:hover{border-color:rgba(216,180,106,.55);background:rgba(216,180,106,.06)}
+.contact .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.contact .v{font-size:15px;font-weight:600;overflow-wrap:anywhere;word-break:break-word}
+
+/* Legal */
+.legal{margin:0;padding:18px clamp(20px,5.5vw,48px) 22px;border-top:1px solid var(--line);
+  background:rgba(0,0,0,.18);font-size:12px;color:var(--ink-3);line-height:1.75}
+.legal dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 20px;margin:0}
+.legal dt{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#71829d}
+.legal dd{margin:2px 0 0;color:var(--ink-2);font-family:var(--sans);font-size:12.5px}
+.legal dd.num{font-family:var(--mono);font-size:12px;letter-spacing:.02em}
+.legal .full{margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line);font-size:11.5px;color:var(--ink-3)}
+
+.foot{margin:16px 0 0;text-align:center;font-size:11.5px;letter-spacing:.04em;color:#6c7d98}
+
+/* Focus states */
+a:focus{outline:none}
+a:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:12px}
+.btn:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+
+/* Responsive */
+@media (max-width:480px){
+  .contact{grid-template-columns:1fr}
+  .brandbar{justify-content:center;text-align:center}
+}
+@media (max-width:360px){
+  body{padding:12px 10px}
+  .card-body{padding:24px 16px 22px}
+  .legal{padding:16px}
+  .btn{font-size:15px;padding:14px 16px}
+  .trade{padding:16px}
+}
+@media (min-width:1400px){
+  .shell{width:min(680px,100%)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn:hover{transform:none}
+  .btn:hover .arrow{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.contact a{border:2px solid ButtonText}
+  .card::before{display:none}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .card{box-shadow:none;border-color:#999;background:#fff}
+}
 </style>
-<script>window.location.replace("https://celion-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://celionsupply.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>CELION<span>Switchgear &amp; Electrical</span></h1>
-  <p>This catalogue is now part of CELION. You are being redirected automatically.</p>
-  <a class="btn" href="https://celion-b2b-store.vercel.app/#catalogue">Open CELION catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
-  <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
-</main>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <div class="brandbar" aria-hidden="true">
+    <span class="mark"><i></i>CELION</span>
+    <span>Brisbane · QLD · Australia</span>
+  </div>
+
+  <main id="main" class="card" aria-labelledby="title">
+    <div class="card-body">
+      <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
+      <h1 id="title">CELION<span>Switchgear &amp; Electrical</span></h1>
+      <p class="lede">This catalogue is now part of CELION. You are being redirected automatically.</p>
+      <p class="status" role="status"><span class="dot" aria-hidden="true"></span>Redirecting to the CELION catalogue…</p>
+
+      <a class="btn" href="https://celionsupply.com/#catalogue">Open CELION catalogue <span class="arrow" aria-hidden="true">→</span></a>
+      <p class="note">If nothing happens, tap the button above.</p>
+
+      <section class="trade" aria-labelledby="trade-h">
+        <h2 id="trade-h">Trade &amp; wholesale enquiries</h2>
+        <p>For trade pricing, project quotes or volume orders on switchgear and electrical lines, contact our Brisbane team directly.</p>
+        <ul class="contact">
+          <li><a href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20%E2%80%94%20CELION%20Switchgear%20%26%20Electrical"><span class="k">Email a quote request</span><span class="v">jeremy@everyvoicegroup.com</span></a></li>
+          <li><a href="tel:+61439303839"><span class="k">Call</span><span class="v">0439 303 839</span></a></li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="legal" aria-label="Company and legal details">
+      <dl>
+        <div><dt>Entity</dt><dd>Every Voice Pty Ltd</dd></div>
+        <div><dt>ABN</dt><dd class="num">37 696 098 218</dd></div>
+        <div><dt>ACN</dt><dd class="num">696 098 218</dd></div>
+        <div><dt>Location</dt><dd>Brisbane, QLD, Australia</dd></div>
+      </dl>
+      <p class="full">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+    </footer>
+  </main>
+
+  <p class="foot">Switchgear &amp; Electrical has moved to CELION.</p>
+</div>
 </body>
 </html>

@@ -5,193 +5,313 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Every Voice Pty Ltd — Official B2B Storefront Directory</title>
 <meta name="description" content="Official B2B storefront directory for Every Voice Pty Ltd (ABN 37 696 098 218): two consolidated superstores — CELION (31 live divisions) and Factory Business Automation (29 live divisions), 1,330 commercial products.">
-<meta name="theme-color" content="#070b14">
+<meta name="theme-color" content="#05080f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20x='1.5'%20y='1.5'%20width='61'%20height='61'%20rx='14'%20fill='%230a1428'%20stroke='%23d8b46a'%20stroke-width='3'/%3E%3Cpath%20d='M15%2027H49V47Q49%2053%2043%2053H21Q15%2053%2015%2047Z'%20fill='%230f1d38'%20stroke='%23d8b46a'%20stroke-width='2'/%3E%3Cpath%20d='M19%2032V47M19%2032H27.5M19%2039.5H26.5M19%2047H27.5M32.5%2032L38.75%2047L45%2032'%20fill='none'%20stroke='%23f0d9a4'%20stroke-width='4'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3Cpath%20d='M17%2011H24.5L21.5%2022A5.25%205.25%200%200%201%2011%2022Z'%20fill='%23ecd29a'/%3E%3Cpath%20d='M24.5%2011H32V22A5.25%205.25%200%200%201%2021.5%2022Z'%20fill='%23cfa45c'/%3E%3Cpath%20d='M32%2011H39.5L42.5%2022A5.25%205.25%200%200%201%2032%2022Z'%20fill='%23ecd29a'/%3E%3Cpath%20d='M39.5%2011H47L53%2022A5.25%205.25%200%200%201%2042.5%2022Z'%20fill='%23cfa45c'/%3E%3Cpath%20d='M23%2058H41'%20fill='none'%20stroke='%23d8b46a'%20stroke-width='2.5'%20stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
 :root{
-  --bg:#070b14;--panel:#101a2e;--panel-deep:#0c1424;--line:rgba(148,163,184,.18);
-  --line-soft:rgba(148,163,184,.1);--text:#eef3fb;--muted:#a7b7cd;--dim:#7f93b0;
-  --gold:#d8b46a;--gold-bright:#ecd29a;--teal:#5fd1c1;--radius:22px;
+  --bg:#05080f;--bg-2:#070c17;--panel:#0c1424;--panel-2:#0a111f;--raise:#111c31;
+  --line:rgba(148,163,184,.16);--line-soft:rgba(148,163,184,.09);--line-hot:rgba(148,163,184,.3);
+  --text:#eef3fb;--muted:#a9b8cd;--dim:#7a8eab;
+  --gold:#d8b46a;--gold-bright:#ecd29a;--gold-soft:rgba(216,180,106,.12);
+  --teal:#5fd1c1;--teal-bright:#a9ece2;--teal-soft:rgba(95,209,193,.1);
+  --ok:#5fd1a0;--radius:18px;--radius-sm:12px;
+  --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{
-  margin:0;min-height:100vh;color:var(--text);line-height:1.6;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  -webkit-font-smoothing:antialiased;
+  margin:0;min-height:100vh;color:var(--text);line-height:1.55;font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   background:
-    radial-gradient(1100px 540px at 8% -10%,rgba(216,180,106,.11),transparent 60%),
-    radial-gradient(950px 540px at 96% 0%,rgba(95,209,193,.075),transparent 55%),
-    linear-gradient(180deg,#070b14 0%,#080e1a 55%,#070b14 100%);
+    radial-gradient(1000px 520px at 6% -12%,rgba(216,180,106,.10),transparent 60%),
+    radial-gradient(900px 520px at 98% -4%,rgba(95,209,193,.07),transparent 55%),
+    linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 50%,var(--bg) 100%);
+  background-attachment:fixed;
 }
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 50% at 50% 0%,#000 30%,transparent 75%);
+          mask-image:radial-gradient(ellipse 80% 50% at 50% 0%,#000 30%,transparent 75%)}
 a{color:inherit}
+button{font:inherit;color:inherit}
 [hidden]{display:none!important}
-.wrap{max-width:1140px;margin:0 auto;padding:clamp(22px,4vw,52px) clamp(16px,3vw,32px) 44px}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:clamp(34px,6vw,64px)}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{font-family:var(--mono)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 14px;border-radius:10px;background:var(--gold);color:#14110a;font-weight:800;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px) 40px}
+:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:2px}
+
+/* ---------- Command bar ---------- */
+.cmdbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  padding:18px 0;margin-bottom:clamp(26px,4.5vw,48px);border-bottom:1px solid var(--line-soft)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
 .mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:0 0 auto;
-  border:1px solid rgba(216,180,106,.55);background:linear-gradient(160deg,rgba(216,180,106,.22),rgba(216,180,106,.04));
-  color:var(--gold-bright);font-weight:800;font-size:13px;letter-spacing:.08em}
-.brand-copy{display:flex;flex-direction:column;line-height:1.25}
-.brand-copy strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--text)}
+  border:1px solid rgba(216,180,106,.55);background:linear-gradient(160deg,rgba(216,180,106,.24),rgba(216,180,106,.04));
+  color:var(--gold-bright);font-weight:800;font-size:13px;letter-spacing:.08em;box-shadow:0 0 24px rgba(216,180,106,.12)}
+.brand-copy{display:flex;flex-direction:column;line-height:1.25;min-width:0}
+.brand-copy strong{font-size:12px;letter-spacing:.2em;text-transform:uppercase}
 .brand-copy span{font-size:12px;color:var(--dim)}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid var(--line);
-  border-radius:999px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
-.pill i{width:6px;height:6px;border-radius:50%;background:var(--teal);display:inline-block;box-shadow:0 0 12px rgba(95,209,193,.7)}
-.hero{max-width:820px;margin-bottom:26px}
-.eyebrow{margin:0 0 12px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-h1{margin:0 0 14px;font-size:clamp(32px,5.6vw,56px);line-height:1.06;letter-spacing:-.035em;font-weight:750}
+.cmd-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid rgba(95,209,160,.28);
+  border-radius:999px;background:rgba(95,209,160,.06);font-size:11.5px;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#b6ecd2;white-space:nowrap}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(95,209,160,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(95,209,160,.55)}70%{box-shadow:0 0 0 8px rgba(95,209,160,0)}100%{box-shadow:0 0 0 0 rgba(95,209,160,0)}}
+.ghost-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:10px;border:1px solid var(--line);
+  background:rgba(12,20,36,.7);font-size:12.5px;font-weight:650;color:var(--muted);text-decoration:none;cursor:pointer;
+  transition:border-color .15s,color .15s,background .15s}
+.ghost-btn:hover{border-color:var(--line-hot);color:var(--text);background:var(--raise)}
+
+/* ---------- Hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:end;margin-bottom:24px}
+.eyebrow{margin:0 0 10px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0;font-size:clamp(30px,4.8vw,50px);line-height:1.06;letter-spacing:-.035em;font-weight:760}
 h1 em{font-style:normal;color:var(--gold-bright)}
-.hero p{margin:0;color:var(--muted);font-size:clamp(15px,1.8vw,17.5px);max-width:70ch}
-.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 34px;padding:16px 18px;
-  background:rgba(216,180,106,.055);border:1px solid rgba(216,180,106,.22);border-radius:14px;color:#d6deea;font-size:14.5px}
-.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 auto;margin-top:7px}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
-.section-head h2{margin:0;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.section-head span{font-size:12.5px;color:var(--dim)}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-bottom:42px}
-.card{position:relative;display:flex;flex-direction:column;padding:clamp(22px,3vw,30px);border-radius:var(--radius);
-  background:linear-gradient(180deg,var(--panel) 0%,var(--panel-deep) 100%);
-  border:1px solid var(--line);box-shadow:0 26px 70px rgba(0,0,0,.32);overflow:hidden}
-.card::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;
-  background:linear-gradient(90deg,transparent,rgba(216,180,106,.85),transparent)}
-.card.factory::before{background:linear-gradient(90deg,transparent,rgba(95,209,193,.8),transparent)}
-.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:18px}
-.badge{display:inline-block;padding:5px 10px;border-radius:8px;font-size:10.5px;font-weight:700;
-  letter-spacing:.06em;text-transform:uppercase;line-height:1.45;
-  background:rgba(216,180,106,.1);border:1px solid rgba(216,180,106,.25);color:var(--gold-bright)}
-.card.factory .badge{background:rgba(95,209,193,.08);border-color:rgba(95,209,193,.24);color:#a9ece2}
-.idx{font-size:12px;letter-spacing:.14em;color:var(--dim);padding-top:5px}
-.card h3{margin:0 0 8px;font-size:clamp(25px,3.2vw,32px);line-height:1.1;letter-spacing:-.025em;font-weight:750}
-.desc{margin:0 0 20px;color:var(--muted);font-size:14.5px}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 22px;padding:0}
-.stat{margin:0;padding:13px 12px;border-radius:13px;background:rgba(7,11,20,.55);border:1px solid var(--line-soft)}
-.stat dt{font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--dim);margin:0 0 5px}
-.stat dd{margin:0;font-size:clamp(20px,2.4vw,24px);font-weight:750;letter-spacing:-.02em;color:var(--text);line-height:1.15}
-.stat dd small{display:block;margin-top:4px;font-size:10.5px;font-weight:500;color:var(--dim);letter-spacing:.01em;line-height:1.35}
+.hero-copy{margin:0;color:var(--muted);font-size:clamp(14.5px,1.6vw,16px)}
+.hero-copy a{color:var(--text);text-decoration-color:rgba(216,180,106,.55);text-underline-offset:3px}
+
+/* ---------- KPI bar ---------- */
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;margin:0 0 28px;padding:0;list-style:none;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--line-soft);
+  box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.kpi{padding:16px 18px;background:linear-gradient(180deg,var(--panel),var(--panel-2));min-width:0}
+.kpi-label{display:flex;align-items:flex-end;min-height:2.7em;line-height:1.3;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.kpi-val{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:780;letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi-sub{display:block;margin-top:4px;font-size:11.5px;color:var(--dim)}
+.kpi.gold .kpi-val{color:var(--gold-bright)}
+.kpi.teal .kpi-val{color:var(--teal-bright)}
+.meter{display:block;height:4px;margin-top:10px;border-radius:99px;background:rgba(148,163,184,.12);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:inherit}
+.kpi.gold .meter i{background:linear-gradient(90deg,#c9a257,#ecd29a)}
+.kpi.teal .meter i{background:linear-gradient(90deg,#3fb5a5,#a9ece2)}
+.kpi.live .kpi-val{color:#b6ecd2}
+
+/* ---------- Superstores ---------- */
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 14px}
+.sec-head h2{margin:0;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:750}
+.sec-head span{font-size:12px;color:var(--dim)}
+.supers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:18px}
+.super{position:relative;display:flex;flex-direction:column;padding:clamp(20px,2.6vw,26px);border-radius:var(--radius);
+  background:linear-gradient(180deg,var(--panel) 0%,var(--panel-2) 100%);border:1px solid var(--line);overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.32)}
+.super::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,rgba(216,180,106,.85),transparent)}
+.super.factory::before{background:linear-gradient(90deg,transparent,rgba(95,209,193,.8),transparent)}
+.super-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.badge{display:inline-block;padding:4px 9px;border-radius:7px;font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.45;
+  background:var(--gold-soft);border:1px solid rgba(216,180,106,.25);color:var(--gold-bright)}
+.super.factory .badge{background:var(--teal-soft);border-color:rgba(95,209,193,.24);color:var(--teal-bright)}
+.idx{font-family:var(--mono);font-size:11.5px;color:var(--dim);padding-top:4px}
+.super h3{margin:0 0 6px;font-size:clamp(22px,2.6vw,28px);line-height:1.12;letter-spacing:-.025em;font-weight:760}
+.desc{margin:0 0 16px;color:var(--muted);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 16px;padding:0}
+.stat{margin:0;padding:11px 12px;border-radius:11px;background:rgba(5,8,15,.55);border:1px solid var(--line-soft)}
+.stat dt{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin:0 0 3px}
+.stat dd{margin:0;font-size:clamp(19px,2.1vw,22px);font-weight:760;letter-spacing:-.02em;line-height:1.15;font-variant-numeric:tabular-nums}
+.stat dd small{display:block;margin-top:3px;font-size:10.5px;font-weight:500;color:var(--dim);letter-spacing:.01em;line-height:1.35}
+.super-url{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:9px 10px 9px 13px;border-radius:11px;
+  background:rgba(5,8,15,.6);border:1px solid var(--line-soft);min-width:0}
+.super-url a{font-family:var(--mono);font-size:13px;color:var(--gold-bright);text-decoration:none;word-break:break-all}
+.super.factory .super-url a{color:var(--teal-bright)}
+.super-url a:hover{text-decoration:underline;text-underline-offset:3px}
+.super-meta{margin:0 0 14px;font-size:12px;color:var(--dim)}
+.super-meta .mono{color:var(--muted)}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:auto;
-  padding:15px 20px;border-radius:13px;text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;
+  padding:13px 18px;border-radius:12px;text-decoration:none;font-weight:800;font-size:14.5px;letter-spacing:.01em;
   color:#14110a;background:linear-gradient(180deg,#ecd29a 0%,#c9a257 100%);
-  box-shadow:0 10px 30px rgba(201,162,87,.18);transition:transform .18s ease,filter .18s ease}
-.cta span{font-size:17px;line-height:1}
-.cta:hover{filter:brightness(1.05);transform:translateY(-1px)}
-.cta:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.card.factory .cta{color:#071717;background:linear-gradient(180deg,#b9f2e9 0%,#64cfc0 100%);box-shadow:0 10px 30px rgba(95,209,193,.15)}
-.card.factory .cta:focus-visible{outline-color:rgba(95,209,193,.55)}
-.addr{display:grid;gap:8px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line-soft);font-size:12.5px;color:var(--muted)}
-.addr .row{display:flex;gap:10px;flex-wrap:wrap;align-items:baseline}
-.addr .k{min-width:118px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
-.addr a{color:var(--text);text-decoration:none;border-bottom:1px solid rgba(148,163,184,.3);word-break:break-all}
-.addr a:hover{border-bottom-color:var(--gold)}
-.drink{margin-top:16px;padding:13px 14px;border-radius:12px;background:rgba(95,209,193,.055);
-  border:1px solid rgba(95,209,193,.16);font-size:12.5px;color:var(--muted)}
-.drink strong{display:block;margin-bottom:4px;color:#a9ece2;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.drink p{margin:0;line-height:1.55}
+  box-shadow:0 10px 28px rgba(201,162,87,.18);transition:transform .16s ease,filter .16s ease}
+.cta:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.super.factory .cta{color:#071717;background:linear-gradient(180deg,#b9f2e9 0%,#64cfc0 100%);box-shadow:0 10px 28px rgba(95,209,193,.15)}
+.drink{margin-top:12px;padding:11px 13px;border-radius:11px;background:var(--teal-soft);border:1px solid rgba(95,209,193,.16);font-size:12.5px;color:var(--muted)}
+.drink strong{display:block;margin-bottom:2px;color:var(--teal-bright);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase}
+.drink p{margin:0}
+.notice{display:flex;gap:11px;align-items:flex-start;margin:0 0 36px;padding:13px 16px;
+  background:rgba(216,180,106,.05);border:1px solid rgba(216,180,106,.2);border-radius:var(--radius-sm);color:#d3dbe8;font-size:13.5px}
+.notice .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 auto;margin-top:7px}
 
-/* Live division directory */
-.directory{padding-top:6px}
-.dir-head{display:flex;align-items:flex-end;justify-content:space-between;gap:22px;flex-wrap:wrap;margin-bottom:26px}
-.dir-head>div:first-child{flex:1 1 420px;min-width:0}
-.dir-head .eyebrow{margin-bottom:10px}
-.dir-head h2{margin:0 0 8px;font-size:clamp(25px,3.4vw,34px);line-height:1.1;letter-spacing:-.03em;font-weight:750}
-.dir-sub{margin:0;color:var(--muted);font-size:14.5px;max-width:66ch}
-.toolbar{display:flex;flex-direction:column;gap:10px;align-items:flex-end;flex:1 1 320px;min-width:min(100%,300px)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.filter{appearance:none;cursor:pointer;padding:9px 14px;border-radius:999px;border:1px solid var(--line);
-  background:rgba(7,11,20,.55);color:var(--muted);font:inherit;font-size:12.5px;font-weight:650;
-  transition:border-color .16s ease,color .16s ease,background .16s ease}
-.filter:hover{border-color:rgba(216,180,106,.45);color:var(--text)}
-.filter.is-active{background:linear-gradient(180deg,rgba(216,180,106,.2),rgba(216,180,106,.08));
-  border-color:rgba(216,180,106,.55);color:var(--gold-bright)}
-.filter:focus-visible,.search:focus-visible{outline:3px solid rgba(216,180,106,.5);outline-offset:2px}
-.search{width:100%;padding:11px 15px;border-radius:12px;border:1px solid var(--line);
-  background:rgba(7,11,20,.6);color:var(--text);font:inherit;font-size:14px}
+/* ---------- Copy button (shared) ---------- */
+.copy-btn{display:none;align-items:center;gap:6px;flex:0 0 auto;padding:6px 10px;border-radius:9px;cursor:pointer;
+  border:1px solid var(--line);background:rgba(5,8,15,.6);color:var(--muted);font-size:12px;font-weight:700;line-height:1;
+  transition:border-color .15s,color .15s,background .15s,transform .1s}
+.js .copy-btn{display:inline-flex}
+.copy-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.copy-btn:hover{color:var(--text);border-color:var(--line-hot);background:var(--raise)}
+.copy-btn:active{transform:scale(.96)}
+.copy-btn.is-copied{color:#b6ecd2;border-color:rgba(95,209,160,.45);background:rgba(95,209,160,.1)}
+
+/* ---------- Directory ---------- */
+.dir-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.dir-head h2{margin:0 0 6px;font-size:clamp(23px,3vw,30px);line-height:1.1;letter-spacing:-.03em;font-weight:760}
+.dir-sub{margin:0;color:var(--muted);font-size:14px;max-width:66ch}
+.toolbar{position:sticky;top:0;z-index:20;margin:0 calc(-1 * clamp(16px,3vw,32px)) 20px;padding:12px clamp(16px,3vw,32px);
+  background:rgba(5,8,15,.82);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);
+  border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+.tb-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.search-box{position:relative;flex:1 1 340px;min-width:0}
+.search-box svg{position:absolute;left:13px;top:50%;width:17px;height:17px;transform:translateY(-50%);fill:none;stroke:var(--dim);stroke-width:2;stroke-linecap:round;pointer-events:none}
+.search{width:100%;height:44px;padding:0 92px 0 40px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(12,20,36,.9);color:var(--text);font:inherit;font-size:14.5px;transition:border-color .15s,box-shadow .15s}
 .search::placeholder{color:var(--dim)}
-.result-count{margin:0;font-size:12px;color:var(--dim)}
-.brand-group{margin-bottom:34px}
-.group-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid var(--line-soft)}
-.group-head h3{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:17px;letter-spacing:-.01em;font-weight:720}
-.group-dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:0 0 auto}
-.group-dot.gold{background:var(--gold);box-shadow:0 0 12px rgba(216,180,106,.65)}
-.group-dot.teal{background:var(--teal);box-shadow:0 0 12px rgba(95,209,193,.65)}
-.group-count{font-weight:500;font-size:12px;color:var(--dim);letter-spacing:.02em}
-.group-domain{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
-.store-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.store-card{display:flex;flex-direction:column;gap:7px;padding:16px 17px;border-radius:15px;text-decoration:none;
-  background:linear-gradient(180deg,rgba(16,26,46,.92),rgba(12,20,36,.92));border:1px solid var(--line);
-  transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
-.store-card:hover{transform:translateY(-2px);border-color:rgba(216,180,106,.5);box-shadow:0 14px 34px rgba(0,0,0,.3)}
-.store-card[data-brand="factory"]:hover{border-color:rgba(95,209,193,.5);box-shadow:0 14px 34px rgba(0,0,0,.3)}
-.store-card:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:2px}
-.store-card[data-brand="factory"]:focus-visible{outline-color:rgba(95,209,193,.55)}
-.store-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.store-name{font-size:14px;font-weight:670;letter-spacing:-.01em;line-height:1.35;color:var(--text)}
-.store-count{flex:0 0 auto;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
-  padding:3px 7px;border-radius:999px;white-space:nowrap;background:rgba(216,180,106,.1);
-  border:1px solid rgba(216,180,106,.22);color:var(--gold-bright)}
-.store-card[data-brand="factory"] .store-count{background:rgba(95,209,193,.08);border-color:rgba(95,209,193,.22);color:#a9ece2}
-.store-url{font-family:var(--mono);font-size:11.5px;line-height:1.45;color:var(--gold);word-break:break-all}
-.store-card[data-brand="factory"] .store-url{color:var(--teal)}
-.store-alias{font-family:var(--mono);font-size:10.5px;line-height:1.45;color:var(--dim);word-break:break-all}
-.store-go{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font-size:12px;font-weight:700;color:var(--muted)}
-.store-card:hover .store-go{color:var(--text)}
-.empty{margin:0 0 30px;padding:26px;text-align:center;border:1px dashed var(--line);border-radius:15px;color:var(--muted);font-size:14px}
+.search:focus{outline:none;border-color:rgba(216,180,106,.6);box-shadow:0 0 0 4px rgba(216,180,106,.12)}
+.search::-webkit-search-cancel-button{display:none}
+.search-aux{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:6px}
+kbd{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:6px;border:1px solid var(--line-hot);
+  border-bottom-width:2px;background:var(--raise);font-family:var(--mono);font-size:11.5px;color:var(--muted);line-height:1}
+.clear-btn{appearance:none;border:0;background:transparent;color:var(--dim);cursor:pointer;padding:4px 6px;border-radius:6px;font-size:12px;font-weight:700}
+.clear-btn:hover{color:var(--text);background:var(--raise)}
+.filters{display:flex;gap:6px;flex-wrap:wrap;padding:4px;border:1px solid var(--line);border-radius:12px;background:rgba(12,20,36,.9)}
+.filter{appearance:none;cursor:pointer;display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px;border-radius:9px;border:1px solid transparent;
+  background:transparent;color:var(--muted);font-size:12.5px;font-weight:700;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.filter:hover{color:var(--text);background:var(--raise)}
+.filter .n{font-family:var(--mono);font-size:11px;padding:2px 6px;border-radius:6px;background:rgba(148,163,184,.12);color:var(--muted)}
+.filter .fdot{width:7px;height:7px;border-radius:50%}
+.filter[data-filter="celion"] .fdot{background:var(--gold)}
+.filter[data-filter="factory"] .fdot{background:var(--teal)}
+.filter.is-active{color:var(--text);background:var(--raise);border-color:var(--line-hot)}
+.filter.is-active[data-filter="celion"]{color:var(--gold-bright);border-color:rgba(216,180,106,.5);background:var(--gold-soft)}
+.filter.is-active[data-filter="factory"]{color:var(--teal-bright);border-color:rgba(95,209,193,.45);background:var(--teal-soft)}
+.filter.is-active .n{background:rgba(238,243,251,.1);color:inherit}
+.sort{height:44px;padding:0 34px 0 12px;border-radius:12px;border:1px solid var(--line);background:rgba(12,20,36,.9);color:var(--muted);
+  font:inherit;font-size:12.5px;font-weight:700;cursor:pointer;appearance:none;-webkit-appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);
+  background-position:calc(100% - 17px) 19px,calc(100% - 12px) 19px;background-size:5px 5px;background-repeat:no-repeat}
+.sort:hover{color:var(--text);border-color:var(--line-hot)}
+.sort option{background:#0c1424;color:var(--text)}
+.tb-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:9px;font-size:12px;color:var(--dim)}
+.tb-meta strong{color:var(--text);font-variant-numeric:tabular-nums}
+.hints{display:flex;gap:14px;flex-wrap:wrap}
+.hints span{display:inline-flex;align-items:center;gap:6px}
+.hints kbd{height:19px;min-width:19px;font-size:10.5px}
 
-.footer{margin-top:8px;padding-top:24px;border-top:1px solid var(--line-soft);display:flex;flex-direction:column;gap:10px}
-.footer .foot-brand{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
-.legal{margin:0;font-size:12.5px;line-height:1.8;color:var(--dim)}
-.legal strong{color:var(--muted);font-weight:600}
-@media (max-width:820px){
-  .cards{grid-template-columns:1fr}
-  .hero{max-width:none}
-  .dir-head{align-items:flex-start}
-  .toolbar{align-items:flex-start;flex-basis:100%;min-width:0}
-  .filters{justify-content:flex-start}
+.group{margin-bottom:30px}
+.group-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line-soft)}
+.group-head h3{margin:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:16.5px;letter-spacing:-.01em;font-weight:740}
+.gdot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.gdot.gold{background:var(--gold);box-shadow:0 0 12px rgba(216,180,106,.65)}
+.gdot.teal{background:var(--teal);box-shadow:0 0 12px rgba(95,209,193,.65)}
+.gcount{font-weight:500;font-size:12px;color:var(--dim)}
+.gdomain{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:10px}
+
+.sc{position:relative;display:flex;flex-direction:column;gap:6px;padding:14px 15px 12px;border-radius:14px;
+  background:linear-gradient(180deg,rgba(14,23,41,.95),rgba(10,17,31,.95));border:1px solid var(--line);
+  transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease,background .15s ease}
+.sc::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;border-radius:2px;background:var(--gold);opacity:.55}
+.sc[data-brand="factory"]::before{background:var(--teal)}
+.sc:hover,.sc:focus-within{transform:translateY(-2px);border-color:rgba(216,180,106,.5);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.sc[data-brand="factory"]:hover,.sc[data-brand="factory"]:focus-within{border-color:rgba(95,209,193,.5)}
+.sc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.sc-name{margin:0;font-size:14px;font-weight:680;letter-spacing:-.01em;line-height:1.35}
+.sc-link{text-decoration:none;color:var(--text)}
+.sc-link::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.sc-link:focus-visible{outline:none}
+.sc:has(.sc-link:focus-visible){outline:3px solid rgba(216,180,106,.55);outline-offset:2px}
+.sc-count{flex:0 0 auto;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:3px 7px;border-radius:999px;white-space:nowrap;
+  background:var(--gold-soft);border:1px solid rgba(216,180,106,.22);color:var(--gold-bright);font-variant-numeric:tabular-nums}
+.sc[data-brand="factory"] .sc-count{background:var(--teal-soft);border-color:rgba(95,209,193,.22);color:var(--teal-bright)}
+.sc-url{font-size:11.5px;line-height:1.45;color:var(--gold);word-break:break-all}
+.sc[data-brand="factory"] .sc-url{color:var(--teal)}
+.sc-alias{font-size:10.5px;line-height:1.45;color:var(--dim);word-break:break-all}
+.sc-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:4px;padding-top:9px;border-top:1px solid var(--line-soft)}
+.sc-open{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--dim);transition:color .15s}
+.sc:hover .sc-open{color:var(--text)}
+.sc .copy-btn{position:relative;z-index:2}
+mark{background:rgba(216,180,106,.28);color:inherit;border-radius:3px;padding:0 1px}
+.empty{margin:0 0 30px;padding:28px;text-align:center;border:1px dashed var(--line-hot);border-radius:14px;color:var(--muted);font-size:14px}
+.empty button{margin-top:12px}
+
+/* ---------- Footer, toast, top ---------- */
+.footer{margin-top:16px;padding-top:22px;border-top:1px solid var(--line-soft);display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot-brand{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.legal{margin:0;font-size:12.5px;line-height:1.8;color:var(--dim);max-width:78ch}
+.legal a{color:var(--muted)}
+.toast-wrap{position:fixed;left:50%;bottom:22px;z-index:60;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none;width:max-content;max-width:calc(100vw - 32px)}
+.toast{display:flex;align-items:center;gap:10px;padding:11px 15px;border-radius:12px;background:rgba(17,28,49,.97);border:1px solid rgba(95,209,160,.4);
+  box-shadow:0 18px 50px rgba(0,0,0,.5);font-size:13px;color:var(--text);max-width:100%;
+  animation:toast-in .22s ease-out both}
+.toast.err{border-color:rgba(248,113,113,.5)}
+.toast .ti{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;background:rgba(95,209,160,.18);color:#b6ecd2;font-size:12px;font-weight:800}
+.toast.err .ti{background:rgba(248,113,113,.18);color:#fecaca}
+.toast .tu{font-family:var(--mono);font-size:12px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46ch}
+.toast.out{animation:toast-out .2s ease-in both}
+@keyframes toast-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes toast-out{to{opacity:0;transform:translateY(6px)}}
+.to-top{position:fixed;right:18px;bottom:18px;z-index:50;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;cursor:pointer;
+  border:1px solid var(--line-hot);background:rgba(17,28,49,.92);color:var(--muted);font-size:17px;box-shadow:0 12px 30px rgba(0,0,0,.4);
+  opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s,color .15s}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{color:var(--text)}
+
+@media (max-width:1020px){
+  .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .kpi.wide{grid-column:span 1}
 }
-@media (max-width:520px){
-  .stats{grid-template-columns:1fr;gap:8px}
-  .stat{display:flex;align-items:baseline;gap:10px;padding:10px 12px}
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;align-items:start}
+  .supers{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpis .kpi:first-child{grid-column:1 / -1}
+  .hints{display:none}
+}
+@media (max-width:560px){
+  .status .long{display:none}
+  .stats{grid-template-columns:1fr;gap:6px}
+  .stat{display:flex;align-items:baseline;gap:10px;padding:9px 11px}
   .stat dt{margin:0;min-width:104px}
-  .stat dd{font-size:19px}
   .stat dd small{display:inline;margin:0 0 0 4px}
-  .addr .k{min-width:100%}
-  .pill{display:none}
-  .store-grid{grid-template-columns:1fr}
-  .filter{font-size:12px;padding:8px 12px}
+  .grid{grid-template-columns:1fr}
+  .filters{width:100%;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .sort{flex:1 1 auto}
+  .search{padding-right:44px}
+  .search-aux kbd{display:none}
+  .toast .tu{max-width:24ch}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{body::before,.toolbar,.to-top,.toast-wrap,.copy-btn{display:none!important}.sc,.super{break-inside:avoid}}
 </style>
 </head>
 <body>
+<a class="skip" href="#division-directory">Skip to storefront directory</a>
 <div class="wrap">
-  <header class="topbar">
+  <header class="cmdbar">
     <div class="brand">
       <div class="mark" aria-hidden="true">EV</div>
       <div class="brand-copy"><strong>Every Voice Pty Ltd</strong><span>Brisbane, QLD, Australia</span></div>
     </div>
-    <div class="pill"><i></i>Official Storefront Directory</div>
+    <div class="cmd-right">
+      <span class="status" title="60 division storefronts live across both superstores"><i class="pulse" aria-hidden="true"></i>60 live<span class="long"> storefronts</span></span>
+      <a class="ghost-btn" href="mailto:jeremy@everyvoicegroup.com">Contact us</a>
+    </div>
   </header>
 
-  <section class="hero">
-    <p class="eyebrow">Every Voice Pty Ltd — Official B2B Storefront Directory</p>
-    <h1>Two official superstores.<br><em>Our complete commercial range.</em></h1>
-    <p>All wholesale and commercial supply under Every Voice Pty Ltd is now presented through two consolidated storefronts. Choose a superstore for its full catalogue, or jump straight to any of the 60 live division storefronts below.</p>
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <p class="eyebrow">Every Voice Pty Ltd — Official B2B Storefront Directory</p>
+      <h1 id="hero-title">Two official superstores.<br><em>Our complete commercial range.</em></h1>
+    </div>
+    <p class="hero-copy">All wholesale and commercial supply under Every Voice Pty Ltd is presented through two consolidated storefronts. Open a superstore for its full catalogue, or <a href="#division-directory">jump straight to any of the 60 live division storefronts</a> — search, filter and copy any link in one click.</p>
   </section>
 
-  <div class="notice" role="note">
-    <div class="dot" aria-hidden="true"></div>
-    <div>All legacy single-category catalogues have been consolidated into these two official superstores and their 60 live division subdomains, so buyers can source our complete range in one place. Every legacy link redirects automatically.</div>
-  </div>
+  <ul class="kpis" aria-label="Directory summary">
+    <li class="kpi"><span class="kpi-label">Official superstores</span><span class="kpi-val">2</span><span class="kpi-sub">CELION · Factory Business Automation</span></li>
+    <li class="kpi live"><span class="kpi-label">Live division storefronts</span><span class="kpi-val">60</span><span class="kpi-sub">Each on its own subdomain</span></li>
+    <li class="kpi"><span class="kpi-label">Commercial products</span><span class="kpi-val">1,330</span><span class="kpi-sub">Across 15 buyer industry ranges</span></li>
+    <li class="kpi gold"><span class="kpi-label">CELION</span><span class="kpi-val">31</span><span class="kpi-sub">divisions · 677 products</span><span class="meter" aria-hidden="true"><i style="width:51.7%"></i></span></li>
+    <li class="kpi teal"><span class="kpi-label">Factory Business Automation</span><span class="kpi-val">29</span><span class="kpi-sub">divisions · 653 products</span><span class="meter" aria-hidden="true"><i style="width:48.3%"></i></span></li>
+  </ul>
 
-  <div class="section-head">
+  <div class="sec-head">
     <h2>Official Product Superstores</h2>
     <span>2 superstores · 60 live divisions · 1,330 commercial products</span>
   </div>
 
-  <main class="cards">
-    <article class="card celion" aria-labelledby="celion-title">
-      <div class="card-top">
+  <main id="main">
+  <div class="supers">
+    <article class="super celion" aria-labelledby="celion-title">
+      <div class="super-top">
         <span class="badge">Registered business name of Every Voice Pty Ltd</span>
         <span class="idx">01</span>
       </div>
@@ -202,19 +322,20 @@ h1 em{font-style:normal;color:var(--gold-bright)}
         <div class="stat"><dt>Product range</dt><dd>677<small> wholesale products</small></dd></div>
         <div class="stat"><dt>Industries served</dt><dd>15<small> buyer industry ranges</small></dd></div>
       </dl>
-      <a class="cta" href="https://celionsupply.com" target="_blank" rel="noopener noreferrer">Visit CELION storefront <span aria-hidden="true">→</span></a>
-      <div class="addr">
-        <div class="row"><span class="k">Storefront address</span><a href="https://celionsupply.com" target="_blank" rel="noopener noreferrer">celionsupply.com</a></div>
-        <div class="row"><span class="k">Division storefronts</span><span>31 live subdomains at *.celionsupply.com</span></div>
+      <div class="super-url">
+        <a href="https://celionsupply.com" target="_blank" rel="noopener noreferrer">celionsupply.com</a>
+        <button type="button" class="copy-btn" data-copy="https://celionsupply.com" aria-label="Copy URL for CELION superstore"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
       </div>
+      <p class="super-meta">Division storefronts: 31 live subdomains at <span class="mono">*.celionsupply.com</span></p>
+      <a class="cta" href="https://celionsupply.com" target="_blank" rel="noopener noreferrer">Visit CELION storefront <span aria-hidden="true">→</span></a>
       <div class="drink">
         <strong>CELION Drink — pre-launch</strong>
         <p>We are inviting distributor expressions of interest only. No stock is on hand, and no health or TGA claims are made.</p>
       </div>
     </article>
 
-    <article class="card factory" aria-labelledby="factory-title">
-      <div class="card-top">
+    <article class="super factory" aria-labelledby="factory-title">
+      <div class="super-top">
         <span class="badge">Registered business name of Every Voice Pty Ltd</span>
         <span class="idx">02</span>
       </div>
@@ -225,410 +346,776 @@ h1 em{font-style:normal;color:var(--gold-bright)}
         <div class="stat"><dt>Product range</dt><dd>653<small> commercial products</small></dd></div>
         <div class="stat"><dt>Industries served</dt><dd>15<small> buyer industry ranges</small></dd></div>
       </dl>
-      <a class="cta" href="https://factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Visit Factory Business Automation storefront <span aria-hidden="true">→</span></a>
-      <div class="addr">
-        <div class="row"><span class="k">Storefront address</span><a href="https://factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">factorybusinessautomation.com</a></div>
-        <div class="row"><span class="k">Division storefronts</span><span>29 live subdomains at *.factorybusinessautomation.com</span></div>
+      <div class="super-url">
+        <a href="https://factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">factorybusinessautomation.com</a>
+        <button type="button" class="copy-btn" data-copy="https://factorybusinessautomation.com" aria-label="Copy URL for Factory Business Automation superstore"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
       </div>
+      <p class="super-meta">Division storefronts: 29 live subdomains at <span class="mono">*.factorybusinessautomation.com</span></p>
+      <a class="cta" href="https://factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Visit Factory Business Automation storefront <span aria-hidden="true">→</span></a>
     </article>
-  </main>
+  </div>
+
+  <div class="notice" role="note">
+    <div class="dot" aria-hidden="true"></div>
+    <div>All legacy single-category catalogues have been consolidated into these two official superstores and their 60 live division subdomains, so buyers can source our complete range in one place. Every legacy link redirects automatically.</div>
+  </div>
 
   <section class="directory" id="division-directory" aria-labelledby="directory-title">
     <div class="dir-head">
       <div>
         <p class="eyebrow">Live Division Storefronts</p>
         <h2 id="directory-title">All 60 division storefronts</h2>
-        <p class="dir-sub">Every division runs on its own live subdomain. Click any card to open that storefront directly in a new tab.</p>
+        <p class="dir-sub">Every division runs on its own live subdomain. Click any card to open that storefront in a new tab, or use <strong>Copy URL</strong> to grab its link.</p>
       </div>
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Filter storefronts by brand">
-          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All 60</button>
-          <button type="button" class="filter" data-filter="celion" aria-pressed="false">CELION 31</button>
-          <button type="button" class="filter" data-filter="factory" aria-pressed="false">Factory Business Automation 29</button>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="tb-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label for="store-search" class="sr-only">Search division storefronts</label>
+          <input id="store-search" class="search" type="search" placeholder="Search divisions, products or subdomains…" autocomplete="off" spellcheck="false" aria-describedby="result-count">
+          <span class="search-aux"><button type="button" class="clear-btn" id="clear-search" hidden aria-label="Clear search">Clear</button><kbd aria-hidden="true">/</kbd></span>
         </div>
-        <input id="store-search" class="search" type="search" placeholder="Search divisions, products or subdomains…" aria-label="Search division storefronts" autocomplete="off">
-        <p class="result-count" id="result-count" aria-live="polite">Showing all 60 storefronts</p>
+        <div class="filters" role="group" aria-label="Filter storefronts by superstore">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span class="n" data-count="all">60</span></button>
+          <button type="button" class="filter" data-filter="celion" aria-pressed="false"><i class="fdot" aria-hidden="true"></i>CELION <span class="n" data-count="celion">31</span></button>
+          <button type="button" class="filter" data-filter="factory" aria-pressed="false"><i class="fdot" aria-hidden="true"></i>Factory Business Automation <span class="n" data-count="factory">29</span></button>
+        </div>
+        <label for="sort" class="sr-only">Sort storefronts</label>
+        <select id="sort" class="sort">
+          <option value="az">Sort: A–Z</option>
+          <option value="za">Sort: Z–A</option>
+          <option value="most">Sort: Most products</option>
+          <option value="fewest">Sort: Fewest products</option>
+        </select>
+      </div>
+      <div class="tb-meta">
+        <p class="result-count" id="result-count" aria-live="polite" style="margin:0">Showing <strong>all 60</strong> storefronts</p>
+        <div class="hints" aria-hidden="true">
+          <span><kbd>/</kbd> search</span>
+          <span><kbd>↵</kbd> open top match</span>
+          <span><kbd>Esc</kbd> clear</span>
+        </div>
       </div>
     </div>
 
-    <div class="brand-group" data-group="celion">
+    <div class="group" data-group="celion">
       <div class="group-head">
-        <h3><span class="group-dot gold" aria-hidden="true"></span>CELION <span class="group-count">31 live storefronts · 677 products</span></h3>
-        <span class="group-domain">*.celionsupply.com</span>
+        <h3><span class="gdot gold" aria-hidden="true"></span>CELION <span class="gcount" data-gcount="celion">31 live storefronts · 677 products</span></h3>
+        <span class="gdomain">*.celionsupply.com</span>
       </div>
-      <div class="store-grid">
-        <a class="store-card" data-brand="celion" href="https://caravan-lithium-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">12V Lithium &amp; Off-Grid Power</span><span class="store-count">31 products</span></span>
-          <span class="store-url">caravan-lithium-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://office-pods-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Acoustic Office Pods</span><span class="store-count">32 products</span></span>
-          <span class="store-url">office-pods-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://acoustic-panels-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Acoustic Panels</span><span class="store-count">20 products</span></span>
-          <span class="store-url">acoustic-panels-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://celion-batteries.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Batteries &amp; Energy Storage</span><span class="store-count">18 products</span></span>
-          <span class="store-url">celion-batteries.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://building-materials-r-us.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Building Materials</span><span class="store-count">5 products</span></span>
-          <span class="store-url">building-materials-r-us.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://coldroom-panels-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Cold Room Panels</span><span class="store-count">26 products</span></span>
-          <span class="store-url">coldroom-panels-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://smart-locks-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Access &amp; Smart Locks</span><span class="store-count">36 products</span></span>
-          <span class="store-url">smart-locks-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://security-cctv-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial CCTV &amp; Security</span><span class="store-count">16 products</span></span>
-          <span class="store-url">security-cctv-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://coffee-supply-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Coffee Supply</span><span class="store-count">17 products</span></span>
-          <span class="store-url">coffee-supply-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://dehumidifiers-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Dehumidifiers</span><span class="store-count">26 products</span></span>
-          <span class="store-url">dehumidifiers-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://drone-power-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Drone Power</span><span class="store-count">20 products</span></span>
-          <span class="store-url">drone-power-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://espresso-machines-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Espresso Machines</span><span class="store-count">19 products</span></span>
-          <span class="store-url">espresso-machines-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://ev-chargers-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial EV Chargers</span><span class="store-count">19 products</span></span>
-          <span class="store-url">ev-chargers-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://ice-machines-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Ice Machines</span><span class="store-count">16 products</span></span>
-          <span class="store-url">ice-machines-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://highbay-led-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial LED Lighting</span><span class="store-count">12 products</span></span>
-          <span class="store-url">highbay-led-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://commercial-fridges-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Refrigeration</span><span class="store-count">21 products</span></span>
-          <span class="store-url">commercial-fridges-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://ro-water-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial RO Water Systems</span><span class="store-count">18 products</span></span>
-          <span class="store-url">ro-water-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://sauna-icebath-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Saunas &amp; Ice Baths</span><span class="store-count">19 products</span></span>
-          <span class="store-url">sauna-icebath-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://shade-sails-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Shade Structures</span><span class="store-count">22 products</span></span>
-          <span class="store-url">shade-sails-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://stainless-kitchens-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Stainless Kitchens</span><span class="store-count">22 products</span></span>
-          <span class="store-url">stainless-kitchens-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://water-filtration-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Water Filtration</span><span class="store-count">17 products</span></span>
-          <span class="store-url">water-filtration-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://celion-concrete.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Concrete Sleepers</span><span class="store-count">23 products</span></span>
-          <span class="store-url">celion-concrete.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://diesel-generators-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Diesel Generators</span><span class="store-count">25 products</span></span>
-          <span class="store-url">diesel-generators-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://marine-hardware-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Marine Hardware</span><span class="store-count">22 products</span></span>
-          <span class="store-url">marine-hardware-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://argosy-marine-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Marine Supply</span><span class="store-count">23 products</span></span>
-          <span class="store-url">argosy-marine-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://prefab-cabins-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Modular Cabins &amp; Site Offices</span><span class="store-count">17 products</span></span>
-          <span class="store-url">prefab-cabins-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://crystal-imports-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Natural Crystals Wholesale</span><span class="store-count">48 products</span></span>
-          <span class="store-url">crystal-imports-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://solar-inverters-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Off-Grid Solar Inverters</span><span class="store-count">24 products</span></span>
-          <span class="store-url">solar-inverters-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://zyl-stone.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Sintered Stone</span><span class="store-count">22 products</span></span>
-          <span class="store-url">zyl-stone.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://solar-pumps-au.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Solar Bore &amp; Farm Pumps</span><span class="store-count">19 products</span></span>
-          <span class="store-url">solar-pumps-au.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="celion" href="https://celion-switchgear.celionsupply.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Switchgear &amp; Electrical</span><span class="store-count">22 products</span></span>
-          <span class="store-url">celion-switchgear.celionsupply.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
+      <div class="grid">
+        <article class="sc" data-brand="celion" data-name="12v lithium &amp; off-grid power" data-products="31" data-search="12v lithium &amp; off-grid power caravan-lithium-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://caravan-lithium-au.celionsupply.com" target="_blank" rel="noopener noreferrer">12V Lithium &amp; Off-Grid Power</a></h4><span class="sc-count">31 products</span></div>
+          <span class="sc-url mono">caravan-lithium-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://caravan-lithium-au.celionsupply.com" aria-label="Copy URL for 12V Lithium &amp; Off-Grid Power"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="acoustic office pods" data-products="32" data-search="acoustic office pods office-pods-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://office-pods-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Acoustic Office Pods</a></h4><span class="sc-count">32 products</span></div>
+          <span class="sc-url mono">office-pods-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://office-pods-au.celionsupply.com" aria-label="Copy URL for Acoustic Office Pods"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="acoustic panels" data-products="20" data-search="acoustic panels acoustic-panels-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://acoustic-panels-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Acoustic Panels</a></h4><span class="sc-count">20 products</span></div>
+          <span class="sc-url mono">acoustic-panels-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://acoustic-panels-au.celionsupply.com" aria-label="Copy URL for Acoustic Panels"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="batteries &amp; energy storage" data-products="18" data-search="batteries &amp; energy storage celion-batteries.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://celion-batteries.celionsupply.com" target="_blank" rel="noopener noreferrer">Batteries &amp; Energy Storage</a></h4><span class="sc-count">18 products</span></div>
+          <span class="sc-url mono">celion-batteries.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://celion-batteries.celionsupply.com" aria-label="Copy URL for Batteries &amp; Energy Storage"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="building materials" data-products="5" data-search="building materials building-materials-r-us.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://building-materials-r-us.celionsupply.com" target="_blank" rel="noopener noreferrer">Building Materials</a></h4><span class="sc-count">5 products</span></div>
+          <span class="sc-url mono">building-materials-r-us.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://building-materials-r-us.celionsupply.com" aria-label="Copy URL for Building Materials"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="cold room panels" data-products="26" data-search="cold room panels coldroom-panels-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://coldroom-panels-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Cold Room Panels</a></h4><span class="sc-count">26 products</span></div>
+          <span class="sc-url mono">coldroom-panels-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://coldroom-panels-au.celionsupply.com" aria-label="Copy URL for Cold Room Panels"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial access &amp; smart locks" data-products="36" data-search="commercial access &amp; smart locks smart-locks-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://smart-locks-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Access &amp; Smart Locks</a></h4><span class="sc-count">36 products</span></div>
+          <span class="sc-url mono">smart-locks-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://smart-locks-au.celionsupply.com" aria-label="Copy URL for Commercial Access &amp; Smart Locks"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial cctv &amp; security" data-products="16" data-search="commercial cctv &amp; security security-cctv-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://security-cctv-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial CCTV &amp; Security</a></h4><span class="sc-count">16 products</span></div>
+          <span class="sc-url mono">security-cctv-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://security-cctv-au.celionsupply.com" aria-label="Copy URL for Commercial CCTV &amp; Security"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial coffee supply" data-products="17" data-search="commercial coffee supply coffee-supply-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://coffee-supply-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Coffee Supply</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">coffee-supply-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://coffee-supply-au.celionsupply.com" aria-label="Copy URL for Commercial Coffee Supply"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial dehumidifiers" data-products="26" data-search="commercial dehumidifiers dehumidifiers-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://dehumidifiers-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Dehumidifiers</a></h4><span class="sc-count">26 products</span></div>
+          <span class="sc-url mono">dehumidifiers-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://dehumidifiers-au.celionsupply.com" aria-label="Copy URL for Commercial Dehumidifiers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial drone power" data-products="20" data-search="commercial drone power drone-power-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://drone-power-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Drone Power</a></h4><span class="sc-count">20 products</span></div>
+          <span class="sc-url mono">drone-power-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://drone-power-au.celionsupply.com" aria-label="Copy URL for Commercial Drone Power"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial espresso machines" data-products="19" data-search="commercial espresso machines espresso-machines-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://espresso-machines-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Espresso Machines</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">espresso-machines-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://espresso-machines-au.celionsupply.com" aria-label="Copy URL for Commercial Espresso Machines"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial ev chargers" data-products="19" data-search="commercial ev chargers ev-chargers-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://ev-chargers-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial EV Chargers</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">ev-chargers-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://ev-chargers-au.celionsupply.com" aria-label="Copy URL for Commercial EV Chargers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial ice machines" data-products="16" data-search="commercial ice machines ice-machines-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://ice-machines-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Ice Machines</a></h4><span class="sc-count">16 products</span></div>
+          <span class="sc-url mono">ice-machines-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://ice-machines-au.celionsupply.com" aria-label="Copy URL for Commercial Ice Machines"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial led lighting" data-products="12" data-search="commercial led lighting highbay-led-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://highbay-led-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial LED Lighting</a></h4><span class="sc-count">12 products</span></div>
+          <span class="sc-url mono">highbay-led-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://highbay-led-au.celionsupply.com" aria-label="Copy URL for Commercial LED Lighting"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial refrigeration" data-products="21" data-search="commercial refrigeration commercial-fridges-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://commercial-fridges-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Refrigeration</a></h4><span class="sc-count">21 products</span></div>
+          <span class="sc-url mono">commercial-fridges-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://commercial-fridges-au.celionsupply.com" aria-label="Copy URL for Commercial Refrigeration"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial ro water systems" data-products="18" data-search="commercial ro water systems ro-water-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://ro-water-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial RO Water Systems</a></h4><span class="sc-count">18 products</span></div>
+          <span class="sc-url mono">ro-water-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://ro-water-au.celionsupply.com" aria-label="Copy URL for Commercial RO Water Systems"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial saunas &amp; ice baths" data-products="19" data-search="commercial saunas &amp; ice baths sauna-icebath-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://sauna-icebath-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Saunas &amp; Ice Baths</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">sauna-icebath-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://sauna-icebath-au.celionsupply.com" aria-label="Copy URL for Commercial Saunas &amp; Ice Baths"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial shade structures" data-products="22" data-search="commercial shade structures shade-sails-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://shade-sails-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Shade Structures</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">shade-sails-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://shade-sails-au.celionsupply.com" aria-label="Copy URL for Commercial Shade Structures"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial stainless kitchens" data-products="22" data-search="commercial stainless kitchens stainless-kitchens-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://stainless-kitchens-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Stainless Kitchens</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">stainless-kitchens-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://stainless-kitchens-au.celionsupply.com" aria-label="Copy URL for Commercial Stainless Kitchens"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="commercial water filtration" data-products="17" data-search="commercial water filtration water-filtration-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://water-filtration-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Commercial Water Filtration</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">water-filtration-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://water-filtration-au.celionsupply.com" aria-label="Copy URL for Commercial Water Filtration"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="concrete sleepers" data-products="23" data-search="concrete sleepers celion-concrete.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://celion-concrete.celionsupply.com" target="_blank" rel="noopener noreferrer">Concrete Sleepers</a></h4><span class="sc-count">23 products</span></div>
+          <span class="sc-url mono">celion-concrete.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://celion-concrete.celionsupply.com" aria-label="Copy URL for Concrete Sleepers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="diesel generators" data-products="25" data-search="diesel generators diesel-generators-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://diesel-generators-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Diesel Generators</a></h4><span class="sc-count">25 products</span></div>
+          <span class="sc-url mono">diesel-generators-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://diesel-generators-au.celionsupply.com" aria-label="Copy URL for Diesel Generators"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="marine hardware" data-products="22" data-search="marine hardware marine-hardware-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://marine-hardware-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Marine Hardware</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">marine-hardware-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://marine-hardware-au.celionsupply.com" aria-label="Copy URL for Marine Hardware"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="marine supply" data-products="23" data-search="marine supply argosy-marine-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://argosy-marine-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Marine Supply</a></h4><span class="sc-count">23 products</span></div>
+          <span class="sc-url mono">argosy-marine-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://argosy-marine-au.celionsupply.com" aria-label="Copy URL for Marine Supply"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="modular cabins &amp; site offices" data-products="17" data-search="modular cabins &amp; site offices prefab-cabins-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://prefab-cabins-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Modular Cabins &amp; Site Offices</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">prefab-cabins-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://prefab-cabins-au.celionsupply.com" aria-label="Copy URL for Modular Cabins &amp; Site Offices"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="natural crystals wholesale" data-products="48" data-search="natural crystals wholesale crystal-imports-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://crystal-imports-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Natural Crystals Wholesale</a></h4><span class="sc-count">48 products</span></div>
+          <span class="sc-url mono">crystal-imports-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://crystal-imports-au.celionsupply.com" aria-label="Copy URL for Natural Crystals Wholesale"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="off-grid solar inverters" data-products="24" data-search="off-grid solar inverters solar-inverters-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://solar-inverters-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Off-Grid Solar Inverters</a></h4><span class="sc-count">24 products</span></div>
+          <span class="sc-url mono">solar-inverters-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://solar-inverters-au.celionsupply.com" aria-label="Copy URL for Off-Grid Solar Inverters"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="sintered stone" data-products="22" data-search="sintered stone zyl-stone.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://zyl-stone.celionsupply.com" target="_blank" rel="noopener noreferrer">Sintered Stone</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">zyl-stone.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://zyl-stone.celionsupply.com" aria-label="Copy URL for Sintered Stone"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="solar bore &amp; farm pumps" data-products="19" data-search="solar bore &amp; farm pumps solar-pumps-au.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://solar-pumps-au.celionsupply.com" target="_blank" rel="noopener noreferrer">Solar Bore &amp; Farm Pumps</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">solar-pumps-au.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://solar-pumps-au.celionsupply.com" aria-label="Copy URL for Solar Bore &amp; Farm Pumps"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="celion" data-name="switchgear &amp; electrical" data-products="22" data-search="switchgear &amp; electrical celion-switchgear.celionsupply.com  celion">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://celion-switchgear.celionsupply.com" target="_blank" rel="noopener noreferrer">Switchgear &amp; Electrical</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">celion-switchgear.celionsupply.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://celion-switchgear.celionsupply.com" aria-label="Copy URL for Switchgear &amp; Electrical"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
       </div>
     </div>
 
-    <div class="brand-group" data-group="factory">
+    <div class="group" data-group="factory">
       <div class="group-head">
-        <h3><span class="group-dot teal" aria-hidden="true"></span>Factory Business Automation <span class="group-count">29 live storefronts · 653 products</span></h3>
-        <span class="group-domain">*.factorybusinessautomation.com</span>
+        <h3><span class="gdot teal" aria-hidden="true"></span>Factory Business Automation <span class="gcount" data-gcount="factory">29 live storefronts · 653 products</span></h3>
+        <span class="gdomain">*.factorybusinessautomation.com</span>
       </div>
-      <div class="store-grid">
-        <a class="store-card" data-brand="factory" href="https://3d-print-farms-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">3D Print Farms</span><span class="store-count">23 products</span></span>
-          <span class="store-url">3d-print-farms-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://air-compressors-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Air Compressors</span><span class="store-count">23 products</span></span>
-          <span class="store-url">air-compressors-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://pet-automation-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Automated Pet Care Systems</span><span class="store-count">16 products</span></span>
-          <span class="store-url">pet-automation-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://cnc-lasers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">CNC &amp; Laser Systems</span><span class="store-count">19 products</span></span>
-          <span class="store-url">cnc-lasers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://scaffolding-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Aluminium Scaffolding</span><span class="store-count">27 products</span></span>
-          <span class="store-url">scaffolding-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://auto-detailing-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Auto Detailing</span><span class="store-count">18 products</span></span>
-          <span class="store-url">auto-detailing-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://utility-carts-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Electric Utility Carts</span><span class="store-count">25 products</span></span>
-          <span class="store-url">utility-carts-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://cleanforce.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Floor Scrubbers</span><span class="store-count">24 products</span></span>
-          <span class="store-url">cleanforce.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://gate-openers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Gate Automation</span><span class="store-count">31 products</span></span>
-          <span class="store-url">gate-openers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://hydroponics-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Hydroponics</span><span class="store-count">22 products</span></span>
-          <span class="store-url">hydroponics-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://thermal-printers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Label Printers</span><span class="store-count">22 products</span></span>
-          <span class="store-url">thermal-printers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://eco-packaging-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Packaging Supply</span><span class="store-count">20 products</span></span>
-          <span class="store-url">eco-packaging-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://pos-hardware-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial POS Hardware</span><span class="store-count">17 products</span></span>
-          <span class="store-url">pos-hardware-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://pressure-washers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Pressure Washers</span><span class="store-count">24 products</span></span>
-          <span class="store-url">pressure-washers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://vacuum-packers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Vacuum Packers</span><span class="store-count">18 products</span></span>
-          <span class="store-url">vacuum-packers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://standing-desks-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Commercial Workstations</span><span class="store-count">20 products</span></span>
-          <span class="store-url">standing-desks-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://concrete-grinders-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Concrete Grinders</span><span class="store-count">27 products</span></span>
-          <span class="store-url">concrete-grinders-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://forklift-chargers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Forklift Chargers</span><span class="store-count">26 products</span></span>
-          <span class="store-url">forklift-chargers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://hydraulic-press-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Hydraulic Presses</span><span class="store-count">26 products</span></span>
-          <span class="store-url">hydraulic-press-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://dust-extractors-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Industrial Dust Extractors</span><span class="store-count">17 products</span></span>
-          <span class="store-url">dust-extractors-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://silicone-molds-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Industrial Moulding Supply</span><span class="store-count">30 products</span></span>
-          <span class="store-url">silicone-molds-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://process-chillers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Industrial Process Chillers</span><span class="store-count">17 products</span></span>
-          <span class="store-url">process-chillers-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://thermal-cameras-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Industrial Thermal Imaging</span><span class="store-count">19 products</span></span>
-          <span class="store-url">thermal-cameras-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://laser-survey-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Laser Survey Equipment</span><span class="store-count">24 products</span></span>
-          <span class="store-url">laser-survey-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://pneumatic-tools-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Pneumatic Trade Tools</span><span class="store-count">23 products</span></span>
-          <span class="store-url">pneumatic-tools-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://trailer-parts-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Trailer Axles &amp; Parts</span><span class="store-count">26 products</span></span>
-          <span class="store-url">trailer-parts-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://ultrasonic-cleaners-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Ultrasonic Parts Cleaners</span><span class="store-count">27 products</span></span>
-          <span class="store-url">ultrasonic-cleaners-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://pallet-racking-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Warehouse Pallet Racking</span><span class="store-count">21 products</span></span>
-          <span class="store-url">pallet-racking-au.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
-        <a class="store-card" data-brand="factory" href="https://tool-cabinets.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">
-          <span class="store-top"><span class="store-name">Workshop Tool Cabinets</span><span class="store-count">21 products</span></span>
-          <span class="store-url">tool-cabinets.factorybusinessautomation.com</span>
-          <span class="store-alias">also workshop-tool-cabinets.factorybusinessautomation.com</span>
-          <span class="store-go">Open storefront <span aria-hidden="true">→</span></span>
-        </a>
+      <div class="grid">
+        <article class="sc" data-brand="factory" data-name="3d print farms" data-products="23" data-search="3d print farms 3d-print-farms-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://3d-print-farms-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">3D Print Farms</a></h4><span class="sc-count">23 products</span></div>
+          <span class="sc-url mono">3d-print-farms-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://3d-print-farms-au.factorybusinessautomation.com" aria-label="Copy URL for 3D Print Farms"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="air compressors" data-products="23" data-search="air compressors air-compressors-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://air-compressors-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Air Compressors</a></h4><span class="sc-count">23 products</span></div>
+          <span class="sc-url mono">air-compressors-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://air-compressors-au.factorybusinessautomation.com" aria-label="Copy URL for Air Compressors"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="automated pet care systems" data-products="16" data-search="automated pet care systems pet-automation-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://pet-automation-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Automated Pet Care Systems</a></h4><span class="sc-count">16 products</span></div>
+          <span class="sc-url mono">pet-automation-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://pet-automation-au.factorybusinessautomation.com" aria-label="Copy URL for Automated Pet Care Systems"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="cnc &amp; laser systems" data-products="19" data-search="cnc &amp; laser systems cnc-lasers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://cnc-lasers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">CNC &amp; Laser Systems</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">cnc-lasers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://cnc-lasers-au.factorybusinessautomation.com" aria-label="Copy URL for CNC &amp; Laser Systems"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial aluminium scaffolding" data-products="27" data-search="commercial aluminium scaffolding scaffolding-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://scaffolding-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Aluminium Scaffolding</a></h4><span class="sc-count">27 products</span></div>
+          <span class="sc-url mono">scaffolding-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://scaffolding-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Aluminium Scaffolding"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial auto detailing" data-products="18" data-search="commercial auto detailing auto-detailing-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://auto-detailing-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Auto Detailing</a></h4><span class="sc-count">18 products</span></div>
+          <span class="sc-url mono">auto-detailing-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://auto-detailing-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Auto Detailing"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial electric utility carts" data-products="25" data-search="commercial electric utility carts utility-carts-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://utility-carts-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Electric Utility Carts</a></h4><span class="sc-count">25 products</span></div>
+          <span class="sc-url mono">utility-carts-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://utility-carts-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Electric Utility Carts"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial floor scrubbers" data-products="24" data-search="commercial floor scrubbers cleanforce.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://cleanforce.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Floor Scrubbers</a></h4><span class="sc-count">24 products</span></div>
+          <span class="sc-url mono">cleanforce.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://cleanforce.factorybusinessautomation.com" aria-label="Copy URL for Commercial Floor Scrubbers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial gate automation" data-products="31" data-search="commercial gate automation gate-openers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://gate-openers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Gate Automation</a></h4><span class="sc-count">31 products</span></div>
+          <span class="sc-url mono">gate-openers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://gate-openers-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Gate Automation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial hydroponics" data-products="22" data-search="commercial hydroponics hydroponics-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://hydroponics-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Hydroponics</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">hydroponics-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://hydroponics-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Hydroponics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial label printers" data-products="22" data-search="commercial label printers thermal-printers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://thermal-printers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Label Printers</a></h4><span class="sc-count">22 products</span></div>
+          <span class="sc-url mono">thermal-printers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://thermal-printers-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Label Printers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial packaging supply" data-products="20" data-search="commercial packaging supply eco-packaging-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://eco-packaging-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Packaging Supply</a></h4><span class="sc-count">20 products</span></div>
+          <span class="sc-url mono">eco-packaging-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://eco-packaging-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Packaging Supply"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial pos hardware" data-products="17" data-search="commercial pos hardware pos-hardware-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://pos-hardware-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial POS Hardware</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">pos-hardware-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://pos-hardware-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial POS Hardware"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial pressure washers" data-products="24" data-search="commercial pressure washers pressure-washers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://pressure-washers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Pressure Washers</a></h4><span class="sc-count">24 products</span></div>
+          <span class="sc-url mono">pressure-washers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://pressure-washers-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Pressure Washers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial vacuum packers" data-products="18" data-search="commercial vacuum packers vacuum-packers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://vacuum-packers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Vacuum Packers</a></h4><span class="sc-count">18 products</span></div>
+          <span class="sc-url mono">vacuum-packers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://vacuum-packers-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Vacuum Packers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="commercial workstations" data-products="20" data-search="commercial workstations standing-desks-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://standing-desks-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Commercial Workstations</a></h4><span class="sc-count">20 products</span></div>
+          <span class="sc-url mono">standing-desks-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://standing-desks-au.factorybusinessautomation.com" aria-label="Copy URL for Commercial Workstations"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="concrete grinders" data-products="27" data-search="concrete grinders concrete-grinders-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://concrete-grinders-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Concrete Grinders</a></h4><span class="sc-count">27 products</span></div>
+          <span class="sc-url mono">concrete-grinders-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://concrete-grinders-au.factorybusinessautomation.com" aria-label="Copy URL for Concrete Grinders"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="forklift chargers" data-products="26" data-search="forklift chargers forklift-chargers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://forklift-chargers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Forklift Chargers</a></h4><span class="sc-count">26 products</span></div>
+          <span class="sc-url mono">forklift-chargers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://forklift-chargers-au.factorybusinessautomation.com" aria-label="Copy URL for Forklift Chargers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="hydraulic presses" data-products="26" data-search="hydraulic presses hydraulic-press-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://hydraulic-press-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Hydraulic Presses</a></h4><span class="sc-count">26 products</span></div>
+          <span class="sc-url mono">hydraulic-press-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://hydraulic-press-au.factorybusinessautomation.com" aria-label="Copy URL for Hydraulic Presses"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="industrial dust extractors" data-products="17" data-search="industrial dust extractors dust-extractors-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://dust-extractors-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Industrial Dust Extractors</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">dust-extractors-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://dust-extractors-au.factorybusinessautomation.com" aria-label="Copy URL for Industrial Dust Extractors"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="industrial moulding supply" data-products="30" data-search="industrial moulding supply silicone-molds-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://silicone-molds-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Industrial Moulding Supply</a></h4><span class="sc-count">30 products</span></div>
+          <span class="sc-url mono">silicone-molds-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://silicone-molds-au.factorybusinessautomation.com" aria-label="Copy URL for Industrial Moulding Supply"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="industrial process chillers" data-products="17" data-search="industrial process chillers process-chillers-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://process-chillers-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Industrial Process Chillers</a></h4><span class="sc-count">17 products</span></div>
+          <span class="sc-url mono">process-chillers-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://process-chillers-au.factorybusinessautomation.com" aria-label="Copy URL for Industrial Process Chillers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="industrial thermal imaging" data-products="19" data-search="industrial thermal imaging thermal-cameras-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://thermal-cameras-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Industrial Thermal Imaging</a></h4><span class="sc-count">19 products</span></div>
+          <span class="sc-url mono">thermal-cameras-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://thermal-cameras-au.factorybusinessautomation.com" aria-label="Copy URL for Industrial Thermal Imaging"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="laser survey equipment" data-products="24" data-search="laser survey equipment laser-survey-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://laser-survey-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Laser Survey Equipment</a></h4><span class="sc-count">24 products</span></div>
+          <span class="sc-url mono">laser-survey-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://laser-survey-au.factorybusinessautomation.com" aria-label="Copy URL for Laser Survey Equipment"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="pneumatic trade tools" data-products="23" data-search="pneumatic trade tools pneumatic-tools-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://pneumatic-tools-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Pneumatic Trade Tools</a></h4><span class="sc-count">23 products</span></div>
+          <span class="sc-url mono">pneumatic-tools-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://pneumatic-tools-au.factorybusinessautomation.com" aria-label="Copy URL for Pneumatic Trade Tools"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="trailer axles &amp; parts" data-products="26" data-search="trailer axles &amp; parts trailer-parts-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://trailer-parts-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Trailer Axles &amp; Parts</a></h4><span class="sc-count">26 products</span></div>
+          <span class="sc-url mono">trailer-parts-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://trailer-parts-au.factorybusinessautomation.com" aria-label="Copy URL for Trailer Axles &amp; Parts"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="ultrasonic parts cleaners" data-products="27" data-search="ultrasonic parts cleaners ultrasonic-cleaners-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://ultrasonic-cleaners-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Ultrasonic Parts Cleaners</a></h4><span class="sc-count">27 products</span></div>
+          <span class="sc-url mono">ultrasonic-cleaners-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://ultrasonic-cleaners-au.factorybusinessautomation.com" aria-label="Copy URL for Ultrasonic Parts Cleaners"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="warehouse pallet racking" data-products="21" data-search="warehouse pallet racking pallet-racking-au.factorybusinessautomation.com  factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://pallet-racking-au.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Warehouse Pallet Racking</a></h4><span class="sc-count">21 products</span></div>
+          <span class="sc-url mono">pallet-racking-au.factorybusinessautomation.com</span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://pallet-racking-au.factorybusinessautomation.com" aria-label="Copy URL for Warehouse Pallet Racking"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
+        <article class="sc" data-brand="factory" data-name="workshop tool cabinets" data-products="21" data-search="workshop tool cabinets tool-cabinets.factorybusinessautomation.com workshop-tool-cabinets.factorybusinessautomation.com factory business automation fab biz auto">
+          <div class="sc-top"><h4 class="sc-name"><a class="sc-link" href="https://tool-cabinets.factorybusinessautomation.com" target="_blank" rel="noopener noreferrer">Workshop Tool Cabinets</a></h4><span class="sc-count">21 products</span></div>
+          <span class="sc-url mono">tool-cabinets.factorybusinessautomation.com</span>
+          <span class="sc-alias">also <span class="mono">workshop-tool-cabinets.factorybusinessautomation.com</span></span>
+          <div class="sc-actions">
+            <span class="sc-open" aria-hidden="true">Open storefront <span class="arr">↗</span></span>
+            <button type="button" class="copy-btn" data-copy="https://tool-cabinets.factorybusinessautomation.com" aria-label="Copy URL for Workshop Tool Cabinets"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5 15V6.5A1.5 1.5 0 0 1 6.5 5H15"/></svg><span>Copy URL</span></button>
+          </div>
+        </article>
       </div>
     </div>
 
-    <p class="empty" id="empty-state" hidden>No storefronts match your search. Try a division name, product type or subdomain.</p>
+    <div class="empty" id="empty-state" hidden>
+      <p style="margin:0">No storefronts match your search. Try a division name, product type or subdomain.</p>
+      <button type="button" class="ghost-btn" id="reset-all">Reset search &amp; filters</button>
+    </div>
   </section>
+  </main>
 
   <footer class="footer">
-    <div class="foot-brand">Every Voice Pty Ltd — Official B2B Storefront Directory</div>
-    <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a> · 0439 303 839</p>
+    <div>
+      <div class="foot-brand">Every Voice Pty Ltd — Official B2B Storefront Directory</div>
+      <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · <a href="mailto:jeremy@everyvoicegroup.com">jeremy@everyvoicegroup.com</a> · 0439 303 839</p>
+    </div>
   </footer>
 </div>
+
+<div class="toast-wrap" id="toasts" role="status" aria-live="polite" aria-atomic="false"></div>
+<button type="button" class="to-top" id="to-top" aria-label="Back to top">↑</button>
+
 <script>
 (function () {
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".store-card"));
-  var groups = Array.prototype.slice.call(document.querySelectorAll(".brand-group"));
-  var filters = Array.prototype.slice.call(document.querySelectorAll(".filter"));
-  var search = document.getElementById("store-search");
-  var countEl = document.getElementById("result-count");
-  var emptyEl = document.getElementById("empty-state");
+  "use strict";
+  document.documentElement.classList.add("js");
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  var cards = $$(".sc");
+  var groups = $$(".group");
+  var filters = $$(".filter");
+  var search = $("#store-search");
+  var clearBtn = $("#clear-search");
+  var sortSel = $("#sort");
+  var countEl = $("#result-count");
+  var emptyEl = $("#empty-state");
+  var toasts = $("#toasts");
+  var TOTAL = cards.length;
   var activeBrand = "all";
 
-  cards.forEach(function (card) {
-    card.setAttribute("data-search", (card.textContent || "").toLowerCase());
+  // Keep the original name markup so search highlighting can be undone cleanly.
+  cards.forEach(function (c) {
+    var link = $(".sc-link", c), url = $(".sc-url", c);
+    c._link = link; c._url = url;
+    c._nameText = link.textContent; c._urlText = url.textContent;
   });
+
+  function esc(s) { return s.replace(/[&<>"']/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]; }); }
+  function highlight(text, terms) {
+    if (!terms.length) return esc(text);
+    var lower = text.toLowerCase(), marks = [];
+    terms.forEach(function (t) {
+      var i = 0;
+      while ((i = lower.indexOf(t, i)) !== -1) { marks.push([i, i + t.length]); i += t.length; }
+    });
+    if (!marks.length) return esc(text);
+    marks.sort(function (a, b) { return a[0] - b[0]; });
+    var out = "", pos = 0;
+    marks.forEach(function (m) {
+      if (m[0] < pos) { if (m[1] > pos) { out += "<mark>" + esc(text.slice(pos, m[1])) + "</mark>"; pos = m[1]; } return; }
+      out += esc(text.slice(pos, m[0])) + "<mark>" + esc(text.slice(m[0], m[1])) + "</mark>";
+      pos = m[1];
+    });
+    return out + esc(text.slice(pos));
+  }
 
   function applyFilters() {
     var query = (search.value || "").trim().toLowerCase();
-    var visible = 0;
+    var terms = query ? query.split(/\s+/) : [];
+    var visible = 0, per = { celion: 0, factory: 0 }, perAll = { celion: 0, factory: 0 }, prods = { celion: 0, factory: 0 };
 
-    cards.forEach(function (card) {
-      var brandMatch = activeBrand === "all" || card.getAttribute("data-brand") === activeBrand;
-      var textMatch = !query || card.getAttribute("data-search").indexOf(query) !== -1;
-      var show = brandMatch && textMatch;
-      card.hidden = !show;
-      if (show) visible += 1;
+    cards.forEach(function (c) {
+      var brand = c.getAttribute("data-brand");
+      var hay = c.getAttribute("data-search");
+      var textMatch = terms.every(function (t) { return hay.indexOf(t) !== -1; });
+      if (textMatch) perAll[brand] += 1;
+      var show = textMatch && (activeBrand === "all" || brand === activeBrand);
+      c.hidden = !show;
+      if (show) { visible += 1; per[brand] += 1; prods[brand] += +c.getAttribute("data-products"); }
+      c._link.innerHTML = highlight(c._nameText, show ? terms : []);
+      c._url.innerHTML = highlight(c._urlText, show ? terms : []);
     });
 
-    groups.forEach(function (group) {
-      var groupCards = Array.prototype.slice.call(group.querySelectorAll(".store-card"));
-      var hasVisible = groupCards.some(function (card) { return !card.hidden; });
-      group.hidden = !hasVisible;
+    groups.forEach(function (g) {
+      var b = g.getAttribute("data-group");
+      g.hidden = per[b] === 0;
+      var gc = $("[data-gcount]", g);
+      var full = b === "celion" ? 31 : 29;
+      gc.textContent = per[b] === full
+        ? full + " live storefronts · " + (b === "celion" ? "677" : "653") + " products"
+        : per[b] + " of " + full + " storefronts · " + prods[b] + " products";
     });
+
+    // Live counts on filter pills reflect the current search.
+    $("[data-count=all]").textContent = perAll.celion + perAll.factory;
+    $("[data-count=celion]").textContent = perAll.celion;
+    $("[data-count=factory]").textContent = perAll.factory;
 
     emptyEl.hidden = visible !== 0;
-    countEl.textContent = query
-      ? "Showing " + visible + " of 60 storefronts"
-      : "Showing " + (activeBrand === "all" ? "all 60" : visible) + " storefronts";
+    clearBtn.hidden = !query;
+    countEl.innerHTML = (visible === TOTAL)
+      ? "Showing <strong>all " + TOTAL + "</strong> storefronts"
+      : "Showing <strong>" + visible + "</strong> of " + TOTAL + " storefronts" + (query ? " for “" + esc(query) + "”" : "");
   }
 
-  filters.forEach(function (button) {
-    button.addEventListener("click", function () {
-      activeBrand = button.getAttribute("data-filter");
-      filters.forEach(function (other) {
-        var isActive = other === button;
-        other.classList.toggle("is-active", isActive);
-        other.setAttribute("aria-pressed", isActive ? "true" : "false");
+  function applySort() {
+    var mode = sortSel.value;
+    $$(".grid").forEach(function (grid) {
+      var items = $$(".sc", grid);
+      items.sort(function (a, b) {
+        var na = a.getAttribute("data-name"), nb = b.getAttribute("data-name");
+        var pa = +a.getAttribute("data-products"), pb = +b.getAttribute("data-products");
+        if (mode === "za") return nb.localeCompare(na);
+        if (mode === "most") return pb - pa || na.localeCompare(nb);
+        if (mode === "fewest") return pa - pb || na.localeCompare(nb);
+        return na.localeCompare(nb);
       });
-      applyFilters();
+      items.forEach(function (el) { grid.appendChild(el); });
+    });
+  }
+
+  function setBrand(brand) {
+    activeBrand = brand;
+    filters.forEach(function (f) {
+      var on = f.getAttribute("data-filter") === brand;
+      f.classList.toggle("is-active", on);
+      f.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    applyFilters();
+  }
+
+  filters.forEach(function (f) { f.addEventListener("click", function () { setBrand(f.getAttribute("data-filter")); }); });
+  search.addEventListener("input", applyFilters);
+  sortSel.addEventListener("change", applySort);
+  clearBtn.addEventListener("click", function () { search.value = ""; applyFilters(); search.focus(); });
+  $("#reset-all").addEventListener("click", function () { search.value = ""; setBrand("all"); search.focus(); });
+
+  // ---------- Keyboard ergonomics ----------
+  function isTyping(el) {
+    if (!el) return false;
+    var t = el.tagName;
+    return el.isContentEditable || t === "INPUT" || t === "TEXTAREA" || t === "SELECT";
+  }
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.altKey && !isTyping(document.activeElement)) {
+      e.preventDefault();
+      search.focus();
+      search.select();
+    }
+  });
+  search.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      e.preventDefault();
+      if (search.value) { search.value = ""; applyFilters(); } else { search.blur(); }
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      var first = cards.filter(function (c) { return !c.hidden; })
+        .sort(function (a, b) { return a.compareDocumentPosition(b) & 4 ? -1 : 1; })[0];
+      if (first) window.open(first._link.href, "_blank", "noopener,noreferrer");
+      else toast("No matching storefront to open", null, true);
+    }
+  });
+
+  // ---------- Copy URL with toast ----------
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", "");
+    ta.style.cssText = "position:fixed;top:0;left:0;opacity:0;pointer-events:none";
+    document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text).then(function () { return true; }, function () { return fallbackCopy(text); });
+    }
+    return Promise.resolve(fallbackCopy(text));
+  }
+  function toast(msg, detail, isErr) {
+    var el = document.createElement("div");
+    el.className = "toast" + (isErr ? " err" : "");
+    el.innerHTML = '<span class="ti" aria-hidden="true">' + (isErr ? "!" : "✓") + "</span><span>" + esc(msg) + "</span>" +
+      (detail ? '<span class="tu">' + esc(detail) + "</span>" : "");
+    while (toasts.children.length >= 3) toasts.removeChild(toasts.firstChild);
+    toasts.appendChild(el);
+    setTimeout(function () { el.classList.add("out"); setTimeout(function () { if (el.parentNode) el.parentNode.removeChild(el); }, 220); }, 2400);
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".copy-btn") : null;
+    if (!btn) return;
+    e.preventDefault(); e.stopPropagation();
+    var url = btn.getAttribute("data-copy");
+    copyText(url).then(function (ok) {
+      if (ok) {
+        toast("URL copied", url.replace(/^https:\/\//, ""));
+        var label = btn.querySelector("span");
+        btn.classList.add("is-copied");
+        label.textContent = "Copied";
+        clearTimeout(btn._t);
+        btn._t = setTimeout(function () { btn.classList.remove("is-copied"); label.textContent = "Copy URL"; }, 1600);
+      } else {
+        toast("Couldn’t copy automatically — press and hold the link to copy", null, true);
+      }
     });
   });
 
-  search.addEventListener("input", applyFilters);
+  // ---------- Back to top ----------
+  var topBtn = $("#to-top");
+  var ticking = false;
+  window.addEventListener("scroll", function () {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () { topBtn.classList.toggle("show", window.scrollY > 700); ticking = false; });
+  }, { passive: true });
+  topBtn.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+
+  applySort();
   applyFilters();
 })();
 </script>

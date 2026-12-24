@@ -12,10 +12,10 @@
       "divisions": 31,
       "products": 677,
       "buyer_industry_ranges": 15,
-      "url": "https://celion-b2b-store.vercel.app",
+      "url": "https://celionsupply.com",
       "custom_domain": "celionsupply.com",
       "custom_domain_status": "activating once DNS completes",
-      "directory": "https://celion-b2b-store.vercel.app/#catalogue"
+      "directory": "https://celionsupply.com/#catalogue"
     },
     {
       "id": "factory-business-automation",
@@ -24,253 +24,253 @@
       "divisions": 29,
       "products": 653,
       "buyer_industry_ranges": 15,
-      "url": "https://fba-b2b-store.vercel.app",
+      "url": "https://factorybusinessautomation.com",
       "custom_domain": "factorybusinessautomation.com",
       "custom_domain_status": "activating once DNS completes",
-      "directory": "https://fba-b2b-store.vercel.app/#catalogue"
+      "directory": "https://factorybusinessautomation.com/#catalogue"
     }
   ],
   "mapping_count": 60,
   "redirects": {
     "3d-print-farms-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "acoustic-panels-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "air-compressors-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "argosy-marine-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "auto-detailing-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "building-materials-r-us": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "caravan-lithium-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "celion-batteries": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "celion-concrete": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "celion-switchgear": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "cleanforce": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "cnc-lasers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "coffee-supply-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "coldroom-panels-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "commercial-fridges-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "concrete-grinders-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "crystal-imports-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "dehumidifiers-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "diesel-generators-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "drone-power-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "dust-extractors-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "eco-packaging-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "espresso-machines-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "ev-chargers-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "forklift-chargers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "gate-openers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "highbay-led-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "hydraulic-press-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "hydroponics-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "ice-machines-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "laser-survey-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "marine-hardware-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "office-pods-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "pallet-racking-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "pet-automation-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "pneumatic-tools-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "pos-hardware-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "prefab-cabins-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "pressure-washers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "process-chillers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "ro-water-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "sauna-icebath-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "scaffolding-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "security-cctv-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "shade-sails-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "silicone-molds-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "smart-locks-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "solar-inverters-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "solar-pumps-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "stainless-kitchens-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "standing-desks-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "thermal-cameras-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "thermal-printers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "tool-cabinets-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "trailer-parts-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "ultrasonic-cleaners-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "utility-carts-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "vacuum-packers-au": {
       "superstore": "Factory Business Automation",
-      "url": "https://fba-b2b-store.vercel.app/#catalogue"
+      "url": "https://factorybusinessautomation.com/#catalogue"
     },
     "water-filtration-au": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     },
     "zyl-stone": {
       "superstore": "CELION",
-      "url": "https://celion-b2b-store.vercel.app/#catalogue"
+      "url": "https://celionsupply.com/#catalogue"
     }
   }
 }

@@ -5,42 +5,160 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELION — Sintered Stone | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://celion-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://celion-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://celionsupply.com/#catalogue">
+<link rel="canonical" href="https://celionsupply.com/#catalogue">
 <meta name="description" content="Sintered Stone has moved to CELION. Redirecting automatically.">
+<meta name="theme-color" content="#0a0f1a">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;
+  --surface:#0e1626;
+  --surface-2:#0b1220;
+  --line:rgba(148,163,184,.16);
+  --line-strong:rgba(148,163,184,.26);
+  --text:#f1f5fb;
+  --muted:#b3c0d4;
+  --subtle:#8d9bb2;
+  --gold:#d8b46a;
+  --gold-hi:#ecd29a;
+  --gold-lo:#c9a257;
+  --ink:#14110a;
+  --radius:18px;
+  --focus:#f3dca7;
+}
+*,*::before,*::after{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,40px) clamp(14px,4vw,32px);
+  font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  color:var(--text);line-height:1.6;font-size:16px;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(216,180,106,.10),transparent 62%),
+    radial-gradient(700px 400px at 100% 110%,rgba(80,110,170,.08),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;border-radius:10px;
+  background:var(--gold-hi);color:var(--ink);font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+
+.card{
+  position:relative;width:min(640px,100%);
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 30px 80px -20px rgba(0,0,0,.6);
+  overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hi) 50%,var(--gold) 80%,transparent)}
+
+.head{padding:clamp(28px,6vw,48px) clamp(20px,6vw,48px) 0;text-align:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;
+  margin:0 0 22px;padding:6px 12px;border:1px solid rgba(216,180,106,.32);border-radius:999px;
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;line-height:1.4;
+  background:rgba(216,180,106,.06);
+}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+h1{margin:0;font-size:clamp(30px,7vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.05}
+h1 span{display:block;margin-top:12px;font-size:clamp(15px,2.6vw,18px);font-weight:500;color:var(--muted);letter-spacing:.01em;line-height:1.4}
+.lead{margin:20px auto 0;max-width:44ch;color:var(--muted);font-size:clamp(15px,2.2vw,16.5px)}
+
+.status{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  margin:22px auto 0;font-size:13px;color:var(--subtle);
+}
+.pulse{position:relative;width:8px;height:8px;border-radius:50%;background:#5fd3a0;flex:none}
+.pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(95,211,160,.45);
+  animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:1}to{transform:scale(1.6);opacity:0}}
+
+.actions{padding:26px clamp(20px,6vw,48px) 0}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;
+  padding:15px 22px;border-radius:12px;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:.01em;line-height:1.2;
+  transition:transform .15s ease,filter .15s ease,box-shadow .15s ease,background-color .15s ease,border-color .15s ease;
+}
+.btn-primary{
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink);
+  box-shadow:0 10px 30px -8px rgba(201,162,87,.45),0 1px 0 rgba(255,255,255,.35) inset;
+}
+.btn-primary:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-primary:active{transform:translateY(0)}
+.btn .arrow{transition:transform .15s ease}
+.btn-primary:hover .arrow{transform:translateX(3px)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:12px}
+.note{margin:12px 0 0;text-align:center;font-size:13px;color:var(--subtle)}
+
+.trade{
+  margin:28px clamp(20px,6vw,48px) 0;padding:clamp(18px,4vw,24px);
+  border:1px solid var(--line-strong);border-radius:14px;background:rgba(255,255,255,.02);
+}
+.trade h2{margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade p{margin:8px 0 0;color:var(--muted);font-size:14.5px}
+.trade-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.contact{
+  display:flex;flex-direction:column;gap:2px;min-width:0;min-height:52px;justify-content:center;
+  padding:12px 14px;border:1px solid var(--line-strong);border-radius:12px;
+  color:var(--text);text-decoration:none;background:rgba(7,11,20,.4);
+  transition:border-color .15s ease,background-color .15s ease;
+}
+.contact:hover{border-color:rgba(216,180,106,.55);background:rgba(216,180,106,.06)}
+.contact small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.contact strong{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+
+.legal{
+  margin:28px 0 0;padding:20px clamp(20px,6vw,48px) clamp(24px,5vw,32px);
+  border-top:1px solid var(--line);background:rgba(0,0,0,.18);
+  font-size:12px;color:var(--subtle);line-height:1.75;text-align:center;
+}
+
+@media (max-width:480px){
+  .trade-grid{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.12em;font-size:10.5px}
+}
+@media (max-width:360px){
+  body{padding:12px 10px}
+  .btn{font-size:15px;padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn-primary:hover{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.contact,.card,.trade{border:1px solid CanvasText}
+}
 </style>
-<script>window.location.replace("https://celion-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://celionsupply.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>CELION<span>Sintered Stone</span></h1>
-  <p>This catalogue is now part of CELION. You are being redirected automatically.</p>
-  <a class="btn" href="https://celion-b2b-store.vercel.app/#catalogue">Open CELION catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="card" aria-labelledby="title">
+  <div class="head">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Every Voice Pty Ltd · Official Storefront Directory</p>
+    <h1 id="title">CELION<span>Sintered Stone</span></h1>
+    <p class="lead">This catalogue is now part of CELION. You are being redirected automatically.</p>
+    <p class="status" role="status"><span class="pulse" aria-hidden="true"></span>Redirecting to the CELION catalogue…</p>
+  </div>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="https://celionsupply.com/#catalogue">Open CELION catalogue <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="note">If nothing happens, tap the button above.</p>
+  </div>
+
+  <section class="trade" aria-labelledby="trade-title">
+    <h2 id="trade-title">Trade &amp; Wholesale Enquiries</h2>
+    <p>For trade pricing, project volumes or a wholesale quote, contact our Brisbane team directly.</p>
+    <div class="trade-grid">
+      <a class="contact" href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20%E2%80%94%20CELION%20Sintered%20Stone"><small>Email a quote request</small><strong>jeremy@everyvoicegroup.com</strong></a>
+      <a class="contact" href="tel:+61439303839"><small>Call</small><strong>0439 303 839</strong></a>
+    </div>
+  </section>
+
   <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
 </main>
 </body>

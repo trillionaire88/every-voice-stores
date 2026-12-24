@@ -5,43 +5,207 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELION — Solar Bore &amp; Farm Pumps | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://celion-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://celion-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://celionsupply.com/#catalogue">
+<link rel="canonical" href="https://celionsupply.com/#catalogue">
 <meta name="description" content="Solar Bore &amp; Farm Pumps has moved to CELION. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;
+  --surface:#0e1628;
+  --surface-2:#0b1220;
+  --line:rgba(148,163,184,.16);
+  --line-strong:rgba(148,163,184,.26);
+  --text:#eef3fb;
+  --muted:#a9b8cf;
+  --subtle:#8a9bb6;
+  --gold:#d8b46a;
+  --gold-hi:#ecd29a;
+  --gold-lo:#c9a257;
+  --ink:#14110a;
+  --focus:#f3dca8;
+  --radius:18px;
+  --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;
+  font-family:var(--sans);font-size:16px;line-height:1.6;color:var(--text);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(216,180,106,.11),transparent 62%),
+    radial-gradient(700px 420px at 100% 110%,rgba(56,89,150,.14),transparent 60%),
+    var(--bg);
+}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;border-radius:10px;
+  background:var(--gold-hi);color:var(--ink);font-weight:700;text-decoration:none;font-size:14px}
+.skip:focus{top:12px}
+
+/* Top bar */
+.topbar{border-bottom:1px solid var(--line);background:rgba(7,11,20,.72)}
+.topbar-inner{max-width:1120px;margin:0 auto;padding:14px clamp(16px,4vw,32px);
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.mark{flex:none;width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink);
+  font-weight:900;font-size:15px;letter-spacing:-.02em}
+.brand-text{display:flex;flex-direction:column;line-height:1.2;min-width:0}
+.brand-name{font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.brand-sub{font-size:12px;color:var(--subtle)}
+.status{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--line-strong);font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(216,180,106,.16)}
+
+/* Main */
+main{flex:1;display:flex;align-items:center;justify-content:center;
+  padding:clamp(28px,6vw,72px) clamp(16px,4vw,32px)}
+.card{width:min(640px,100%);
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line-strong);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 30px 80px rgba(0,0,0,.45);
+  overflow:hidden}
+.card-head{padding:clamp(28px,5vw,44px) clamp(20px,5vw,44px) 0}
+.eyebrow{margin:0 0 14px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;line-height:1.5}
+h1{margin:0;font-size:clamp(28px,5.2vw,40px);font-weight:800;letter-spacing:-.025em;line-height:1.1}
+h1 span{display:block;margin-top:10px;font-size:clamp(16px,2.6vw,19px);font-weight:500;
+  color:var(--muted);letter-spacing:-.005em;line-height:1.35}
+.lede{margin:18px 0 0;color:var(--muted);font-size:clamp(15px,2.2vw,16.5px);max-width:52ch}
+
+.progress{margin:26px 0 0;height:3px;border-radius:3px;background:rgba(148,163,184,.14);overflow:hidden}
+.progress i{display:block;height:100%;width:40%;border-radius:3px;
+  background:linear-gradient(90deg,var(--gold-lo),var(--gold-hi));
+  animation:slide 1.6s cubic-bezier(.4,0,.2,1) infinite}
+@keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+
+.card-body{padding:24px clamp(20px,5vw,44px) clamp(24px,4vw,36px)}
+.dest{display:flex;flex-direction:column;gap:4px;padding:14px 16px;border-radius:12px;
+  background:rgba(7,11,20,.55);border:1px solid var(--line)}
+.dest-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.dest-url{font-family:var(--mono);font-size:13px;color:var(--text);word-break:break-all}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;
+  margin-top:18px;padding:14px 22px;border-radius:12px;text-decoration:none;
+  font-weight:800;font-size:15.5px;letter-spacing:.01em;text-align:center;
+  transition:transform .15s ease,filter .15s ease,background-color .15s ease,border-color .15s ease}
+.btn-primary{background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink);
+  box-shadow:0 10px 30px rgba(201,162,87,.2)}
+.btn-primary:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-primary:active{transform:none}
+.note{margin:12px 0 0;font-size:13px;color:var(--subtle);text-align:center}
+
+/* Trade pathway */
+.trade{margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}
+.trade h2{margin:0;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade-title{margin:8px 0 0;font-size:clamp(18px,3vw,21px);font-weight:700;letter-spacing:-.01em;line-height:1.3}
+.trade p.copy{margin:8px 0 0;color:var(--muted);font-size:14.5px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.contact{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:12px;
+  border:1px solid var(--line-strong);background:rgba(255,255,255,.02);text-decoration:none;min-width:0;
+  transition:border-color .15s ease,background-color .15s ease}
+.contact:hover{border-color:rgba(216,180,106,.55);background:rgba(216,180,106,.06)}
+.contact-k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.contact-v{font-size:15px;font-weight:600;color:var(--text);overflow-wrap:anywhere}
+.btn-secondary{margin-top:12px;background:transparent;color:var(--gold-hi);border:1px solid rgba(216,180,106,.5)}
+.btn-secondary:hover{background:rgba(216,180,106,.08);border-color:var(--gold)}
+
+/* Legal */
+.legal-wrap{padding:20px clamp(20px,5vw,44px) 26px;background:rgba(7,11,20,.5);border-top:1px solid var(--line)}
+.legal{margin:0;font-size:12px;color:var(--subtle);line-height:1.75}
+
+footer{padding:0 clamp(16px,4vw,32px) 28px;text-align:center;font-size:12px;color:var(--subtle)}
+
+@media (max-width:480px){
+  .contact-grid{grid-template-columns:1fr}
+  .status{display:none}
+}
+@media (max-width:360px){
+  body{font-size:15px}
+  .card{border-radius:14px}
+  .eyebrow{letter-spacing:.12em}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .progress i{width:100%;transform:none}
+  .btn-primary:hover{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.contact,.card,.dest{border:1px solid CanvasText}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .topbar,.progress,.skip{display:none}
+  .card{box-shadow:none;border-color:#999;background:#fff}
+}
 </style>
-<script>window.location.replace("https://celion-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://celionsupply.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>CELION<span>Solar Bore &amp; Farm Pumps</span></h1>
-  <p>This catalogue is now part of CELION. You are being redirected automatically.</p>
-  <a class="btn" href="https://celion-b2b-store.vercel.app/#catalogue">Open CELION catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
-  <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">C</span>
+      <span class="brand-text">
+        <span class="brand-name">CELION</span>
+        <span class="brand-sub">Every Voice Pty Ltd · Brisbane, QLD</span>
+      </span>
+    </div>
+    <span class="status"><span class="dot" aria-hidden="true"></span>Catalogue relocated</span>
+  </div>
+</header>
+
+<main id="main">
+  <article class="card" aria-labelledby="page-title">
+    <div class="card-head">
+      <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
+      <h1 id="page-title">CELION<span>Solar Bore &amp; Farm Pumps</span></h1>
+      <p class="lede" role="status">This catalogue is now part of CELION. You are being redirected automatically.</p>
+      <div class="progress" aria-hidden="true"><i></i></div>
+    </div>
+
+    <div class="card-body">
+      <div class="dest">
+        <span class="dest-label">New catalogue location</span>
+        <span class="dest-url">celionsupply.com/#catalogue</span>
+      </div>
+
+      <a class="btn btn-primary" href="https://celionsupply.com/#catalogue">Open CELION catalogue →</a>
+      <p class="note">If nothing happens, tap the button above.</p>
+
+      <section class="trade" aria-labelledby="trade-heading">
+        <h2 id="trade-heading">Trade &amp; wholesale</h2>
+        <p class="trade-title">Request a trade or wholesale quote</p>
+        <p class="copy">For volume, project or account enquiries on Solar Bore &amp; Farm Pumps, contact the Every Voice team directly.</p>
+        <div class="contact-grid">
+          <a class="contact" href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20%E2%80%94%20Solar%20Bore%20%26%20Farm%20Pumps%20(CELION)">
+            <span class="contact-k">Email</span>
+            <span class="contact-v">jeremy@everyvoicegroup.com</span>
+          </a>
+          <a class="contact" href="tel:+61439303839">
+            <span class="contact-k">Phone</span>
+            <span class="contact-v">0439 303 839</span>
+          </a>
+        </div>
+        <a class="btn btn-secondary" href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20%E2%80%94%20Solar%20Bore%20%26%20Farm%20Pumps%20(CELION)">Request a trade quote by email</a>
+      </section>
+    </div>
+
+    <div class="legal-wrap">
+      <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+    </div>
+  </article>
 </main>
+
+<footer>Every Voice Pty Ltd · Brisbane, QLD, Australia</footer>
 </body>
 </html>

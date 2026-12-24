@@ -5,42 +5,157 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Factory Business Automation — Trailer Axles &amp; Parts | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://fba-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://fba-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://factorybusinessautomation.com/#catalogue">
+<link rel="canonical" href="https://factorybusinessautomation.com/#catalogue">
 <meta name="description" content="Trailer Axles &amp; Parts has moved to Factory Business Automation. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;--surface:#0e1729;--surface-2:#0b1322;
+  --line:rgba(148,163,184,.16);--line-strong:rgba(148,163,184,.26);
+  --text:#f1f5fb;--muted:#a9b8cd;--subtle:#8d9db5;
+  --gold:#d8b46a;--gold-hi:#ecd29a;--gold-lo:#c9a257;--ink:#14110a;
+  --ok:#7fd1a8;
+  --radius:20px;
+  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,40px) clamp(12px,4vw,32px);
+  font-family:var(--font);color:var(--text);line-height:1.6;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(216,180,106,.13),transparent 62%),
+    radial-gradient(700px 420px at 100% 110%,rgba(56,92,160,.10),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:-9999px;top:auto}
+.skip:focus{left:16px;top:16px;z-index:10;padding:10px 14px;border-radius:10px;background:var(--gold-hi);color:var(--ink);font-weight:700;text-decoration:none}
+
+.card{
+  position:relative;width:min(620px,100%);
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 30px 80px rgba(0,0,0,.48);
+  overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold-lo) 20%,var(--gold-hi) 50%,var(--gold-lo) 80%,transparent);
+}
+.card-body{padding:clamp(28px,6vw,52px) clamp(20px,5vw,48px) clamp(24px,5vw,40px);text-align:center}
+
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center;
+  margin:0 0 22px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;line-height:1.5;
+}
+.eyebrow::before,.eyebrow::after{content:"";width:22px;height:1px;background:rgba(216,180,106,.5)}
+
+.status{
+  display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;
+  padding:6px 12px;border-radius:999px;border:1px solid var(--line-strong);
+  background:rgba(127,209,168,.06);color:var(--muted);font-size:12.5px;font-weight:600;letter-spacing:.01em;
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(127,209,168,.55);animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(127,209,168,.5)}70%{box-shadow:0 0 0 8px rgba(127,209,168,0)}100%{box-shadow:0 0 0 0 rgba(127,209,168,0)}}
+
+h1{margin:0;font-size:clamp(25px,5.2vw,36px);font-weight:800;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+h1 span{display:block;margin-top:10px;font-size:clamp(14.5px,2.4vw,17px);font-weight:500;color:var(--muted);letter-spacing:0;line-height:1.4}
+
+.lead{margin:20px auto 0;max-width:46ch;color:var(--muted);font-size:clamp(14.5px,2.2vw,15.5px);text-wrap:pretty}
+
+.actions{margin-top:30px;display:grid;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;
+  padding:15px 22px;border-radius:12px;
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink);
+  text-decoration:none;font-weight:800;font-size:15.5px;letter-spacing:.01em;line-height:1.3;
+  box-shadow:0 10px 30px rgba(201,162,87,.2),0 1px 0 rgba(255,255,255,.35) inset;
+  transition:filter .18s ease,transform .18s ease,box-shadow .18s ease;
+}
+.btn:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:0 14px 34px rgba(201,162,87,.26),0 1px 0 rgba(255,255,255,.35) inset}
+.btn:active{transform:translateY(0)}
+.note{margin:12px 0 0;font-size:12.5px;color:var(--subtle)}
+
+.trade{
+  margin-top:30px;padding:clamp(18px,4vw,24px);text-align:left;
+  border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.02);
+}
+.trade h2{margin:0 0 4px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade p{margin:0;color:var(--muted);font-size:14px}
+.trade-links{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tlink{
+  display:flex;flex-direction:column;gap:2px;min-height:48px;padding:12px 14px;border-radius:10px;
+  border:1px solid var(--line-strong);background:rgba(7,11,20,.45);color:var(--text);text-decoration:none;
+  transition:border-color .18s ease,background-color .18s ease;
+  min-width:0;
+}
+.tlink small{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.tlink span{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.tlink:hover{border-color:rgba(216,180,106,.55);background:rgba(216,180,106,.06)}
+
+.legal{
+  margin:0;padding:18px clamp(20px,5vw,48px) 22px;
+  border-top:1px solid var(--line);background:rgba(0,0,0,.18);
+  font-size:11.5px;color:var(--subtle);line-height:1.75;text-align:center;overflow-wrap:anywhere;
+}
+
+a:focus{outline:none}
+a:focus-visible{outline:3px solid var(--gold-hi);outline-offset:3px;border-radius:12px}
+.btn:focus-visible{box-shadow:0 0 0 6px rgba(216,180,106,.25)}
+
+@media (max-width:420px){
+  .trade-links{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.14em;font-size:10.5px}
+  .eyebrow::before,.eyebrow::after{display:none}
+}
+@media (max-width:340px){
+  body{padding:12px 10px}
+  .btn{font-size:14.5px;padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn:hover{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.tlink{border:1px solid ButtonText}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .card{box-shadow:none;border-color:#999;background:#fff}
+}
 </style>
-<script>window.location.replace("https://fba-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://factorybusinessautomation.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>Factory Business Automation<span>Trailer Axles &amp; Parts</span></h1>
-  <p>This catalogue is now part of Factory Business Automation. You are being redirected automatically.</p>
-  <a class="btn" href="https://fba-b2b-store.vercel.app/#catalogue">Open Factory Business Automation catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="card" aria-labelledby="title">
+  <div class="card-body">
+    <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
+    <p class="status" role="status"><span class="dot" aria-hidden="true"></span>Catalogue moved · Redirecting</p>
+    <h1 id="title">Factory Business Automation<span>Trailer Axles &amp; Parts</span></h1>
+    <p class="lead">This catalogue is now part of Factory Business Automation. You are being redirected automatically.</p>
+
+    <div class="actions">
+      <a class="btn" href="https://factorybusinessautomation.com/#catalogue">Open Factory Business Automation catalogue →</a>
+    </div>
+    <p class="note">If nothing happens, tap the button above.</p>
+
+    <section class="trade" aria-labelledby="trade-title">
+      <h2 id="trade-title">Trade &amp; wholesale enquiries</h2>
+      <p>For trade pricing, volume orders or a formal quote, contact our Brisbane team directly.</p>
+      <div class="trade-links">
+        <a class="tlink" href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20%E2%80%94%20Trailer%20Axles%20%26%20Parts"><small>Email a quote request</small><span>jeremy@everyvoicegroup.com</span></a>
+        <a class="tlink" href="tel:+61439303839"><small>Call</small><span>0439 303 839</span></a>
+      </div>
+    </section>
+  </div>
   <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
 </main>
 </body>

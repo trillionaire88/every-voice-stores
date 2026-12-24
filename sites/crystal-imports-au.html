@@ -5,43 +5,165 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELION — Natural Crystals Wholesale | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://celion-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://celion-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://celionsupply.com/#catalogue">
+<link rel="canonical" href="https://celionsupply.com/#catalogue">
 <meta name="description" content="Natural Crystals Wholesale has moved to CELION. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;
+  --surface:#0e1729;
+  --surface-2:#0b1322;
+  --line:rgba(148,163,184,.16);
+  --line-strong:rgba(148,163,184,.26);
+  --text:#f1f5fb;
+  --muted:#a9b8ce;
+  --subtle:#8d9db6;
+  --gold:#e0bf7c;
+  --gold-deep:#c9a257;
+  --ink:#14110a;
+  --radius:18px;
+  --focus:0 0 0 3px #070b14,0 0 0 6px #e0bf7c;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:clamp(16px,4vw,48px) clamp(12px,4vw,32px);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size:16px;color:var(--text);line-height:1.6;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(224,191,124,.10),transparent 62%),
+    radial-gradient(700px 420px at 100% 110%,rgba(56,84,140,.14),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:12px;top:-60px;z-index:10;padding:10px 14px;border-radius:10px;
+  background:var(--gold);color:var(--ink);font-weight:700;text-decoration:none}
+.skip:focus{top:12px;outline:none;box-shadow:var(--focus)}
+
+.shell{width:min(640px,100%)}
+.card{
+  position:relative;overflow:hidden;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 40px 90px -30px rgba(0,0,0,.65);
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold-deep) 20%,var(--gold) 50%,var(--gold-deep) 80%,transparent)}
+
+.head{padding:clamp(28px,6vw,52px) clamp(20px,5.5vw,48px) clamp(22px,4vw,32px);text-align:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;
+  font-size:11px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;
+}
+.eyebrow::before,.eyebrow::after{content:"";width:22px;height:1px;background:currentColor;opacity:.55;flex:none}
+h1{margin:0;font-size:clamp(30px,7vw,44px);line-height:1.05;letter-spacing:-.025em;font-weight:800}
+h1 span{display:block;margin-top:12px;font-size:clamp(15px,2.6vw,18px);font-weight:500;
+  letter-spacing:.005em;color:var(--muted)}
+
+.status{
+  display:inline-flex;align-items:center;gap:10px;margin:24px 0 0;
+  padding:8px 14px;border:1px solid var(--line-strong);border-radius:999px;
+  font-size:13px;color:var(--muted);background:rgba(255,255,255,.02);
+}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none;
+  box-shadow:0 0 0 0 rgba(224,191,124,.55);animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(224,191,124,.55)}80%,100%{box-shadow:0 0 0 9px rgba(224,191,124,0)}}
+
+.lead{margin:20px auto 0;max-width:44ch;color:var(--muted);font-size:clamp(15px,2.4vw,16.5px)}
+
+.actions{padding:0 clamp(20px,5.5vw,48px)}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+  min-height:54px;padding:15px 22px;border-radius:12px;
+  font-weight:800;font-size:16px;letter-spacing:.01em;text-decoration:none;text-align:center;
+  transition:transform .15s ease,filter .15s ease,background-color .15s ease,border-color .15s ease;
+}
+.btn-primary{background:linear-gradient(180deg,#f0d8a3,var(--gold-deep));color:var(--ink);
+  box-shadow:0 14px 34px -12px rgba(201,162,87,.55)}
+.btn-primary:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.btn-primary .arrow{transition:transform .15s ease}
+.btn-primary:hover .arrow{transform:translateX(3px)}
+.btn:focus-visible,.contact a:focus-visible{outline:none;box-shadow:var(--focus)}
+.note{margin:12px 0 0;text-align:center;font-size:13px;color:var(--subtle)}
+
+.trade{
+  margin:clamp(26px,5vw,36px) clamp(20px,5.5vw,48px) 0;
+  padding:clamp(18px,4vw,24px);
+  border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.025);
+}
+.trade h2{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade p{margin:8px 0 0;font-size:14.5px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.contact a{
+  display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:58px;
+  padding:11px 14px;border:1px solid var(--line-strong);border-radius:11px;
+  color:var(--text);text-decoration:none;background:rgba(7,11,20,.35);
+  transition:border-color .15s ease,background-color .15s ease;min-width:0;
+}
+.contact a:hover{border-color:rgba(224,191,124,.55);background:rgba(224,191,124,.06)}
+.contact small{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.contact strong{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+
+.legal{
+  margin:clamp(26px,5vw,36px) 0 0;
+  padding:18px clamp(20px,5.5vw,48px) clamp(22px,4.5vw,30px);
+  border-top:1px solid var(--line);
+  font-size:12px;line-height:1.75;color:var(--subtle);text-align:center;
+}
+
+@media (max-width:420px){
+  .contact{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.12em;gap:8px}
+  .eyebrow::before,.eyebrow::after{width:14px}
+}
+@media (max-width:340px){
+  .eyebrow::before,.eyebrow::after{display:none}
+  .btn{font-size:15px;padding:14px 16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn-primary:hover,.btn-primary:hover .arrow{transform:none}
+}
+@media (forced-colors:active){
+  .card,.trade,.contact a,.btn{border:1px solid CanvasText}
+  .btn:focus-visible,.contact a:focus-visible{outline:3px solid Highlight;outline-offset:2px}
+}
 </style>
-<script>window.location.replace("https://celion-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://celionsupply.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>CELION<span>Natural Crystals Wholesale</span></h1>
-  <p>This catalogue is now part of CELION. You are being redirected automatically.</p>
-  <a class="btn" href="https://celion-b2b-store.vercel.app/#catalogue">Open CELION catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<main id="main" class="card" tabindex="-1">
+  <header class="head">
+    <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
+    <h1>CELION<span>Natural Crystals Wholesale</span></h1>
+    <p class="status" role="status"><span class="pulse" aria-hidden="true"></span>Redirecting to the CELION catalogue</p>
+    <p class="lead">This catalogue is now part of CELION. You are being redirected automatically.</p>
+  </header>
+
+  <div class="actions">
+    <a class="btn btn-primary" href="https://celionsupply.com/#catalogue">Open CELION catalogue <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="note">If nothing happens, tap the button above.</p>
+  </div>
+
+  <section class="trade" aria-labelledby="trade-title">
+    <h2 id="trade-title">Trade &amp; wholesale enquiries</h2>
+    <p>Contact Every Voice Pty Ltd directly for trade pricing, volume orders and quotes.</p>
+    <div class="contact">
+      <a href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20request%20%E2%80%94%20CELION%20Natural%20Crystals%20Wholesale"><small>Email a quote request</small><strong>jeremy@everyvoicegroup.com</strong></a>
+      <a href="tel:+61439303839"><small>Call</small><strong>0439 303 839</strong></a>
+    </div>
+  </section>
+
   <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
 </main>
+</div>
 </body>
 </html>

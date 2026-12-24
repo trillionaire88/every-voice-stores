@@ -5,43 +5,139 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELION — Off-Grid Solar Inverters | Catalogue Moved</title>
 <meta name="robots" content="noindex,follow">
-<meta http-equiv="refresh" content="0;url=https://celion-b2b-store.vercel.app/#catalogue">
-<link rel="canonical" href="https://celion-b2b-store.vercel.app/#catalogue">
+<meta http-equiv="refresh" content="0;url=https://celionsupply.com/#catalogue">
+<link rel="canonical" href="https://celionsupply.com/#catalogue">
 <meta name="description" content="Off-Grid Solar Inverters has moved to CELION. Redirecting automatically.">
+<meta name="theme-color" content="#070b14">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box}
+:root{
+  color-scheme:dark;
+  --bg:#070b14;--surface:#0e1729;--surface-2:#0b1322;
+  --line:rgba(148,163,184,.16);--line-strong:rgba(148,163,184,.26);
+  --text:#f1f5fb;--muted:#a9b8cf;--subtle:#8a9bb6;
+  --gold:#d8b46a;--gold-hi:#ecd29a;--gold-lo:#c9a257;--ink:#14110a;
+  --radius:20px;--radius-sm:12px;
+  --focus:0 0 0 3px var(--bg),0 0 0 6px rgba(236,210,154,.85);
+}
+*,*::before,*::after{box-sizing:border-box}
 html,body{min-height:100%}
-body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;
-  font-family:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  color:#eef3fb;line-height:1.6;-webkit-font-smoothing:antialiased;
-  background:radial-gradient(900px 480px at 50% -10%,rgba(216,180,106,.12),transparent 60%),#070b14}
-.card{width:min(580px,100%);text-align:center;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);
-  background:linear-gradient(180deg,#101a2e,#0c1424);border:1px solid rgba(148,163,184,.18);
-  border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.eyebrow{margin:0 0 10px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#d8b46a;font-weight:700}
-h1{margin:0 0 8px;font-size:clamp(24px,4vw,32px);letter-spacing:-.02em;line-height:1.15}
-h1 span{display:block;font-size:clamp(14px,2.2vw,16px);font-weight:500;color:#9fb0c9;letter-spacing:0;margin-top:8px}
-p{margin:14px 0 0;color:#9fb0c9;font-size:14.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;width:100%;
-  padding:15px 22px;border-radius:12px;background:linear-gradient(180deg,#ecd29a,#c9a257);color:#14110a;
-  text-decoration:none;font-weight:800;font-size:15px;letter-spacing:.01em;box-shadow:0 10px 30px rgba(201,162,87,.18)}
-.btn:hover{filter:brightness(1.05)}
-.btn:focus-visible{outline:3px solid rgba(216,180,106,.55);outline-offset:3px}
-.note{margin-top:14px;font-size:12px;color:#7386a3}
-.legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(148,163,184,.14);font-size:11.5px;color:#7386a3;line-height:1.7}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;
+  padding:clamp(16px,4vw,40px) clamp(12px,4vw,32px);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:
+    radial-gradient(1000px 520px at 50% -12%,rgba(216,180,106,.13),transparent 62%),
+    radial-gradient(700px 420px at 100% 110%,rgba(59,92,150,.14),transparent 60%),
+    var(--bg);
+}
+.skip{position:absolute;left:12px;top:-60px;padding:10px 14px;border-radius:10px;background:var(--gold-hi);color:var(--ink);font-weight:700;text-decoration:none;z-index:10}
+.skip:focus{top:12px;outline:none;box-shadow:var(--focus)}
+
+.card{
+  position:relative;width:min(620px,100%);overflow:hidden;
+  background:linear-gradient(180deg,var(--surface),var(--surface-2));
+  border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 32px 90px rgba(0,0,0,.5);
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold-hi) 50%,var(--gold) 80%,transparent)}
+.card-body{padding:clamp(28px,6vw,52px) clamp(20px,5.5vw,48px) clamp(24px,5vw,40px);text-align:center}
+
+.eyebrow{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;
+  margin:0 0 22px;padding:6px 12px;border:1px solid rgba(216,180,106,.28);border-radius:999px;
+  background:rgba(216,180,106,.06);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;line-height:1.4}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+
+h1{margin:0;font-size:clamp(30px,7vw,44px);font-weight:800;letter-spacing:-.025em;line-height:1.05}
+h1 span{display:block;margin-top:12px;font-size:clamp(15px,3.4vw,18px);font-weight:500;color:var(--muted);letter-spacing:0;line-height:1.35}
+
+.lead{margin:20px auto 0;max-width:44ch;color:var(--muted);font-size:clamp(14.5px,2.6vw,16px)}
+
+.status{display:inline-flex;align-items:center;gap:10px;margin:22px 0 0;padding:8px 14px;border-radius:999px;
+  background:rgba(148,163,184,.08);border:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.spinner{width:12px;height:12px;border-radius:50%;border:2px solid rgba(216,180,106,.25);border-top-color:var(--gold);animation:spin .9s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;
+  margin-top:26px;padding:15px 22px;border-radius:var(--radius-sm);
+  background:linear-gradient(180deg,var(--gold-hi),var(--gold-lo));color:var(--ink);
+  text-decoration:none;font-weight:800;font-size:15.5px;letter-spacing:.01em;
+  box-shadow:0 12px 32px rgba(201,162,87,.2),0 1px 0 rgba(255,255,255,.35) inset;
+  transition:transform .15s ease,filter .15s ease,box-shadow .15s ease}
+.btn:hover{filter:brightness(1.05);transform:translateY(-1px);box-shadow:0 16px 38px rgba(201,162,87,.26),0 1px 0 rgba(255,255,255,.35) inset}
+.btn:active{transform:translateY(0)}
+.btn .arrow{transition:transform .15s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+
+.note{margin:12px 0 0;font-size:12.5px;color:var(--subtle)}
+
+.trade{margin-top:30px;padding:22px clamp(16px,4vw,24px);text-align:left;
+  border:1px solid var(--line-strong);border-radius:16px;background:rgba(7,11,20,.45)}
+.trade h2{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trade p{margin:8px 0 0;color:var(--muted);font-size:14px;line-height:1.55}
+.trade-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.ghost{display:flex;flex-direction:column;gap:2px;min-height:48px;padding:12px 14px;border-radius:var(--radius-sm);
+  border:1px solid var(--line-strong);background:rgba(148,163,184,.05);color:var(--text);text-decoration:none;
+  transition:border-color .15s ease,background-color .15s ease;overflow-wrap:anywhere}
+.ghost small{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--subtle);font-weight:700}
+.ghost strong{font-size:14px;font-weight:600}
+.ghost:hover{border-color:rgba(216,180,106,.55);background:rgba(216,180,106,.07)}
+
+a:focus{outline:none}
+a:focus-visible{outline:none;box-shadow:var(--focus)}
+.btn:focus-visible{box-shadow:var(--focus),0 12px 32px rgba(201,162,87,.2)}
+
+.legal{margin:0;padding:18px clamp(20px,5.5vw,48px) 22px;border-top:1px solid var(--line);
+  background:rgba(7,11,20,.35);font-size:11.5px;color:var(--subtle);line-height:1.75;text-align:center}
+.legal strong{color:var(--muted);font-weight:600}
+
+@media (max-width:420px){
+  .trade-actions{grid-template-columns:1fr}
+  .eyebrow{letter-spacing:.12em;font-size:10px}
+}
+@media (max-width:340px){
+  body{padding:12px 8px}
+  .card-body{padding:26px 16px 22px}
+  .legal{padding:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .btn:hover,.btn:hover .arrow{transform:none}
+}
+@media (forced-colors:active){
+  .btn,.ghost{border:1px solid ButtonText}
+  a:focus-visible{outline:3px solid Highlight}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .card{box-shadow:none;border-color:#999}
+}
 </style>
-<script>window.location.replace("https://celion-b2b-store.vercel.app/#catalogue");</script>
+<script>window.location.replace("https://celionsupply.com/#catalogue");</script>
 </head>
 <body>
-<main class="card">
-  <p class="eyebrow">Every Voice Pty Ltd · Official Storefront Directory</p>
-  <h1>CELION<span>Off-Grid Solar Inverters</span></h1>
-  <p>This catalogue is now part of CELION. You are being redirected automatically.</p>
-  <a class="btn" href="https://celion-b2b-store.vercel.app/#catalogue">Open CELION catalogue →</a>
-  <p class="note">If nothing happens, tap the button above.</p>
-  <p class="legal">Every Voice Pty Ltd · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="card" aria-labelledby="page-title">
+  <div class="card-body">
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Every Voice Pty Ltd · Official Storefront Directory</p>
+    <h1 id="page-title">CELION<span>Off-Grid Solar Inverters</span></h1>
+    <p class="lead">This catalogue is now part of CELION. You are being redirected automatically.</p>
+    <p class="status" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span>Redirecting to the CELION catalogue…</p>
+    <a class="btn" href="https://celionsupply.com/#catalogue">Open CELION catalogue <span class="arrow" aria-hidden="true">→</span></a>
+    <p class="note">If nothing happens, tap the button above.</p>
+
+    <section class="trade" aria-labelledby="trade-title">
+      <h2 id="trade-title">Trade &amp; wholesale enquiries</h2>
+      <p>Installers, integrators and commercial buyers can contact our Brisbane team directly for trade and wholesale quotes.</p>
+      <div class="trade-actions">
+        <a class="ghost" href="mailto:jeremy@everyvoicegroup.com?subject=Trade%20quote%20enquiry%20%E2%80%94%20Off-Grid%20Solar%20Inverters"><small>Email</small><strong>jeremy@everyvoicegroup.com</strong></a>
+        <a class="ghost" href="tel:+61439303839"><small>Phone</small><strong>0439 303 839</strong></a>
+      </div>
+    </section>
+  </div>
+  <p class="legal"><strong>Every Voice Pty Ltd</strong> · ABN 37 696 098 218 · ACN 696 098 218 · Brisbane, QLD, Australia · Not registered for GST — no GST added · jeremy@everyvoicegroup.com · 0439 303 839</p>
 </main>
 </body>
 </html>
